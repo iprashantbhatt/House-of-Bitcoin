@@ -1,5 +1,37 @@
 [
   {
+    "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+    "source": "CoinDesk",
+    "time": "11/28/2026, 8:06:11 PM",
+    "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "category": "Markets"
+  },
+  {
+    "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+    "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
+    "source": "CoinDesk",
+    "time": "11/28/2026, 5:01:54 PM",
+    "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "category": "Markets"
+  },
+  {
+    "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+    "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+    "source": "CoinDesk",
+    "time": "11/28/2026, 3:00:00 PM",
+    "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+    "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
+    "source": "CoinDesk",
+    "time": "11/28/2026, 2:02:18 PM",
+    "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+    "category": "Markets"
+  },
+  {
     "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
     "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
     "source": "CoinDesk",
@@ -32,35 +64,19 @@
     "category": "Markets"
   },
   {
-    "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-    "summary": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance.",
-    "source": "CoinDesk",
-    "time": "11/27/2026, 12:34:37 PM",
-    "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "11/28/2026, 2:55:00 PM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-    "summary": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
-    "source": "CoinDesk",
-    "time": "11/27/2026, 12:22:42 PM",
-    "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-    "category": "Markets"
-  },
-  {
-    "title": "Injective asks SEC to allow order books for tokenized stock trading",
-    "summary": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to order-book systems.",
-    "source": "CoinDesk",
-    "time": "11/27/2026, 12:07:17 PM",
-    "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-    "category": "Markets"
-  },
-  {
-    "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-    "summary": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch.",
-    "source": "CoinDesk",
-    "time": "11/27/2026, 11:51:27 AM",
-    "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
+    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+    "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
+    "source": "CoinTelegraph",
+    "time": "11/28/2026, 2:28:00 PM",
+    "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -77,14 +93,6 @@
     "source": "CoinTelegraph",
     "time": "11/28/2026, 8:43:00 AM",
     "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "11/27/2026, 11:12:51 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -120,11 +128,27 @@
     "category": "Markets"
   },
   {
-    "title": "What was Coinbase worth while Nasdaq was closed?",
-    "summary": "A Thanksgiving buyer paid 106.24 USDC per Coinbase share. Whether that looked like a holiday rally depended on when you’d last checked the stock.",
-    "source": "CoinTelegraph",
-    "time": "11/27/2026, 3:40:54 PM",
-    "link": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+    "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+    "source": "Decrypt",
+    "time": "11/28/2026, 7:01:02 PM",
+    "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+    "category": "Markets"
+  },
+  {
+    "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+    "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+    "source": "Decrypt",
+    "time": "11/28/2026, 6:01:02 PM",
+    "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+    "category": "Markets"
+  },
+  {
+    "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
+    "summary": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
+    "source": "Decrypt",
+    "time": "11/28/2026, 3:01:02 PM",
+    "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
     "category": "Markets"
   },
   {
@@ -168,27 +192,27 @@
     "category": "Markets"
   },
   {
-    "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
-    "summary": "Banned Nvidia racks were found at a Shanghai data center tied to Alice Huang, as Trump said the U.S. could still take a stake in the firm.",
-    "source": "Decrypt",
-    "time": "11/27/2026, 6:09:30 PM",
-    "link": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
+    "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+    "summary": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
+    "source": "The Block",
+    "time": "11/28/2026, 11:09:15 PM",
+    "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
     "category": "Markets"
   },
   {
-    "title": "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS",
-    "summary": "Modders have added multiplayer to an unofficial PC port and unlocked higher frame rates on jailbroken consoles.",
-    "source": "Decrypt",
-    "time": "11/27/2026, 5:21:40 PM",
-    "link": "https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
+    "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+    "summary": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
+    "source": "The Block",
+    "time": "11/28/2026, 9:33:47 PM",
+    "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
     "category": "Markets"
   },
   {
-    "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
-    "summary": "Ethereum has rolled out a steady stream of upgrades since 2022. Here’s how those changes fit together—and what’s still ahead.",
-    "source": "Decrypt",
-    "time": "11/27/2026, 2:50:04 PM",
-    "link": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond",
+    "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+    "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
+    "source": "The Block",
+    "time": "11/28/2026, 4:16:48 PM",
+    "link": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
     "category": "Markets"
   },
   {
@@ -229,30 +253,6 @@
     "source": "The Block",
     "time": "11/27/2026, 11:45:02 AM",
     "link": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15",
-    "summary": "Developers also discussed whether post-quantum readiness should trump other proposals set for the subsequent Ethereum upgrade, Hegotá.",
-    "source": "The Block",
-    "time": "11/27/2026, 8:51:14 AM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
-    "category": "Markets"
-  },
-  {
-    "title": "China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation",
-    "summary": "The decision comes after the group met in May in Uzbekistan and identified cross-border digital payments as a new area of cooperation.",
-    "source": "The Block",
-    "time": "11/27/2026, 5:18:40 AM",
-    "link": "https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029",
-    "category": "Markets"
-  },
-  {
-    "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
-    "summary": "In today's newsletter, JPMorgan flags bitcoin 'capitulation' as Strategy's NAV multiple sinks; Democrats step up opposition to SEC's crypto plans; and more.",
-    "source": "The Block",
-    "time": "11/27/2026, 3:20:00 AM",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025",
     "category": "Markets"
   }
 ]
