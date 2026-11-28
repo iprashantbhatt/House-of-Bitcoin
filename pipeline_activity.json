@@ -233,5 +233,10 @@
     "timestamp": "2026-11-28 12:00:48",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
+  },
+  {
+    "timestamp": "2026-11-29 00:00:17",
+    "step": "SITE-UPDATE",
+    "details": "Updated HOB portal: Switzerland’s first spot Bitcoin ETF ticks up 0.6%"
   }
 ]
