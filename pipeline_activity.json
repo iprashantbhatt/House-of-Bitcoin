@@ -253,5 +253,10 @@
     "timestamp": "2026-11-29 00:07:44",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Switzerland’s first spot Bitcoin ETF ticks up 0.6%"
+  },
+  {
+    "timestamp": "2026-11-29 00:08:27",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: Switzerland’s first spot Bitcoin ETF ticks up 0.6%"
   }
 ]
