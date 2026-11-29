@@ -283,5 +283,10 @@
     "timestamp": "2026-11-30 00:07:48",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin dips back under $60K as gold seals worst 6"
+  },
+  {
+    "timestamp": "2026-11-30 00:08:33",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: Bitcoin dips back under $60K as gold seals worst 6"
   }
 ]
