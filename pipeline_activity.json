@@ -258,5 +258,10 @@
     "timestamp": "2026-11-29 00:08:27",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Switzerland’s first spot Bitcoin ETF ticks up 0.6%"
+  },
+  {
+    "timestamp": "2026-11-29 12:00:50",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
