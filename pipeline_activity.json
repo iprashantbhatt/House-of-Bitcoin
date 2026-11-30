@@ -298,5 +298,10 @@
     "timestamp": "2026-12-01 00:00:19",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Bitcoin misses tech rally as Anthropic reclaims $1"
+  },
+  {
+    "timestamp": "2026-12-01 00:01:07",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
