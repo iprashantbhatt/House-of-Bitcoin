@@ -308,5 +308,10 @@
     "timestamp": "2026-12-01 00:08:52",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-12-01_00-00-23.mp4"
+  },
+  {
+    "timestamp": "2026-12-01 00:08:58",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Bitcoin misses tech rally as Anthropic reclaims $1"
   }
 ]
