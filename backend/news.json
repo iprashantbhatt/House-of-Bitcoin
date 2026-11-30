@@ -1,5 +1,37 @@
 [
   {
+    "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+    "summary": "Your look at what’s coming in the week starting Nov. 30.",
+    "source": "CoinDesk",
+    "time": "11/30/2026, 10:59:46 AM",
+    "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+    "category": "Markets"
+  },
+  {
+    "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+    "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+    "source": "CoinDesk",
+    "time": "11/30/2026, 6:13:26 AM",
+    "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+    "summary": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support.",
+    "source": "CoinDesk",
+    "time": "11/30/2026, 5:15:23 AM",
+    "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+    "category": "Markets"
+  },
+  {
+    "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+    "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+    "source": "CoinDesk",
+    "time": "11/29/2026, 11:37:00 PM",
+    "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+    "category": "Markets"
+  },
+  {
     "title": "Prediction market court moves will take some time: State of Crypto ",
     "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
     "source": "CoinDesk",
@@ -32,43 +64,59 @@
     "category": "Markets"
   },
   {
-    "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-    "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-    "source": "CoinDesk",
-    "time": "11/28/2026, 5:01:54 PM",
-    "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+    "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
+    "source": "CoinTelegraph",
+    "time": "11/30/2026, 11:19:57 AM",
+    "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-    "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-    "source": "CoinDesk",
-    "time": "11/28/2026, 3:00:00 PM",
-    "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "title": "French Senate advances 2027 budget with higher proposed crypto fines",
+    "summary": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote on the full 2027 budget on Dec. 9.",
+    "source": "CoinTelegraph",
+    "time": "11/30/2026, 10:56:39 AM",
+    "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-    "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-    "source": "CoinDesk",
-    "time": "11/28/2026, 2:02:18 PM",
-    "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-    "category": "Markets"
-  },
-  {
-    "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-    "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
-    "source": "CoinDesk",
-    "time": "11/28/2026, 10:32:51 AM",
-    "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+    "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+    "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+    "source": "CoinTelegraph",
+    "time": "11/30/2026, 10:09:56 AM",
+    "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "11/29/2026, 2:22:00 PM",
+    "time": "11/30/2026, 7:00:00 AM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+    "summary": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
+    "source": "CoinTelegraph",
+    "time": "11/30/2026, 5:44:54 AM",
+    "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+    "summary": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
+    "source": "CoinTelegraph",
+    "time": "11/30/2026, 4:00:46 AM",
+    "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+    "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+    "source": "CoinTelegraph",
+    "time": "11/30/2026, 12:10:47 AM",
+    "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -80,51 +128,11 @@
     "category": "Markets"
   },
   {
-    "title": "AI agents can already move money — who is accountable when they get it wrong?",
-    "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
-    "source": "CoinTelegraph",
-    "time": "11/29/2026, 12:30:00 PM",
-    "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-    "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
-    "source": "CoinTelegraph",
-    "time": "11/29/2026, 11:38:00 AM",
-    "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-    "summary": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
-    "source": "CoinTelegraph",
-    "time": "11/29/2026, 8:55:00 AM",
-    "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-    "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
-    "source": "CoinTelegraph",
-    "time": "11/28/2026, 2:28:00 PM",
-    "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-    "summary": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
-    "source": "CoinTelegraph",
-    "time": "11/28/2026, 11:31:00 AM",
-    "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-    "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
-    "source": "CoinTelegraph",
-    "time": "11/28/2026, 8:43:00 AM",
-    "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+    "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
+    "source": "Decrypt",
+    "time": "11/30/2026, 11:29:56 AM",
+    "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
     "category": "Markets"
   },
   {
@@ -184,11 +192,11 @@
     "category": "Markets"
   },
   {
-    "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-    "summary": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency's eventual recovery from prolonged, painful bear markets.",
-    "source": "Decrypt",
-    "time": "11/27/2026, 8:46:02 PM",
-    "link": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
+    "title": "LayerZero developing hash-based prover to add second post-quantum path",
+    "summary": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
+    "source": "The Block",
+    "time": "11/30/2026, 10:28:48 AM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
     "category": "Markets"
   },
   {
@@ -245,14 +253,6 @@
     "source": "The Block",
     "time": "11/27/2026, 7:13:45 PM",
     "link": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-    "category": "Markets"
-  },
-  {
-    "title": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low",
-    "summary": "USDT issuer Tether spent about $10 million earlier this week to acquire 3.72 million Bitdeer Class A ordinary shares.",
-    "source": "The Block",
-    "time": "11/27/2026, 4:00:21 PM",
-    "link": "https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554",
     "category": "Markets"
   }
 ]
