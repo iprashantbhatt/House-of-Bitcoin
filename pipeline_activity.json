@@ -323,5 +323,10 @@
     "timestamp": "2026-12-01 12:01:05",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
+  },
+  {
+    "timestamp": "2026-12-02 00:00:19",
+    "step": "SITE-UPDATE",
+    "details": "Updated HOB portal: Bitcoin stalls at $61.4K as Iran strike fears push"
   }
 ]
