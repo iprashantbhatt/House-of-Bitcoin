@@ -333,5 +333,10 @@
     "timestamp": "2026-12-02 00:00:49",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
+  },
+  {
+    "timestamp": "2026-12-02 00:08:23",
+    "step": "VIDEO-RENDER",
+    "details": "Rendered short: hob_final_2026-12-02_00-00-22.mp4"
   }
 ]
