@@ -343,5 +343,10 @@
     "timestamp": "2026-12-02 00:08:29",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin stalls at $61.4K as Iran strike fears push"
+  },
+  {
+    "timestamp": "2026-12-02 00:09:13",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: Bitcoin stalls at $61.4K as Iran strike fears push"
   }
 ]
