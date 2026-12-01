@@ -338,5 +338,10 @@
     "timestamp": "2026-12-02 00:08:23",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-12-02_00-00-22.mp4"
+  },
+  {
+    "timestamp": "2026-12-02 00:08:29",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Bitcoin stalls at $61.4K as Iran strike fears push"
   }
 ]
