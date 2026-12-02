@@ -368,5 +368,10 @@
     "timestamp": "2026-12-03 00:07:47",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-12-03_00-00-21.mp4"
+  },
+  {
+    "timestamp": "2026-12-03 00:07:53",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Bitcoin may stay in $60K–$90K range until inflatio"
   }
 ]
