@@ -353,5 +353,10 @@
     "timestamp": "2026-12-02 12:00:52",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
+  },
+  {
+    "timestamp": "2026-12-03 00:00:18",
+    "step": "SITE-UPDATE",
+    "details": "Updated HOB portal: Bitcoin may stay in $60K–$90K range until inflatio"
   }
 ]
