@@ -1,5 +1,29 @@
 [
   {
+    "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+    "summary": "Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges.",
+    "source": "CoinDesk",
+    "time": "12/2/2026, 9:14:35 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+    "category": "Markets"
+  },
+  {
+    "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+    "summary": "A New York judge approved the restriction, which Kalshi offered while fighting the state's attempt to shut it down.",
+    "source": "CoinDesk",
+    "time": "12/2/2026, 8:13:47 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+    "category": "Markets"
+  },
+  {
+    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+    "summary": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
+    "source": "CoinDesk",
+    "time": "12/2/2026, 8:03:17 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+    "category": "Markets"
+  },
+  {
     "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
     "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
     "source": "CoinDesk",
@@ -40,27 +64,35 @@
     "category": "Markets"
   },
   {
-    "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-    "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
-    "source": "CoinDesk",
-    "time": "12/1/2026, 5:17:59 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+    "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+    "summary": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.",
+    "source": "CoinTelegraph",
+    "time": "12/2/2026, 11:32:23 AM",
+    "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-    "summary": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress.",
-    "source": "CoinDesk",
-    "time": "12/1/2026, 4:38:03 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+    "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+    "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
+    "source": "CoinTelegraph",
+    "time": "12/2/2026, 10:51:47 AM",
+    "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-    "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
-    "source": "CoinDesk",
-    "time": "12/1/2026, 4:06:18 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+    "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+    "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
+    "source": "CoinTelegraph",
+    "time": "12/2/2026, 9:32:09 AM",
+    "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/2/2026, 7:00:00 AM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -73,7 +105,7 @@
   },
   {
     "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-    "summary": "Amazon is entering an open-weight AI market that are being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
+    "summary": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
     "source": "CoinTelegraph",
     "time": "12/2/2026, 2:42:59 AM",
     "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,35 +128,11 @@
     "category": "Markets"
   },
   {
-    "title": "Binance admits delay in firing executive over suspicious transfers",
-    "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
-    "source": "CoinTelegraph",
-    "time": "12/1/2026, 11:13:01 PM",
-    "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-    "summary": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.",
-    "source": "CoinTelegraph",
-    "time": "12/1/2026, 9:23:20 PM",
-    "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-    "summary": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.",
-    "source": "CoinTelegraph",
-    "time": "12/1/2026, 8:26:48 PM",
-    "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-    "summary": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.",
-    "source": "CoinTelegraph",
-    "time": "12/1/2026, 6:19:37 PM",
-    "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
+    "summary": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter.",
+    "source": "Decrypt",
+    "time": "12/2/2026, 11:53:15 AM",
+    "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
     "category": "Markets"
   },
   {
@@ -184,11 +192,35 @@
     "category": "Markets"
   },
   {
-    "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
-    "summary": "After days of speculation about broken encryption, Anthropic published four research papers that pose no practical threat to existing security systems. We've seen this kind of AI research hype before.",
-    "source": "Decrypt",
-    "time": "12/1/2026, 6:00:54 PM",
-    "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+    "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+    "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins.",
+    "source": "The Block",
+    "time": "12/2/2026, 11:37:26 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+    "category": "Markets"
+  },
+  {
+    "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
+    "summary": "The partial restraining order applies only prospectively and leaves the broader dispute over state regulation of the platform unresolved.",
+    "source": "The Block",
+    "time": "12/2/2026, 11:21:18 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+    "category": "Markets"
+  },
+  {
+    "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
+    "summary": "Aron previously criticized Robinhood for listing a tokenized version of AMC's shares and demanded that trading stop.",
+    "source": "The Block",
+    "time": "12/2/2026, 9:51:11 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+    "category": "Markets"
+  },
+  {
+    "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+    "summary": "USD1's depegging coincided with a sharp decline in WLFI token following concerns surrounding a large WLFI-backed loan on Dolomite.",
+    "source": "The Block",
+    "time": "12/2/2026, 8:05:40 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
     "category": "Markets"
   },
   {
@@ -221,38 +253,6 @@
     "source": "The Block",
     "time": "12/1/2026, 8:38:00 PM",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-    "category": "Markets"
-  },
-  {
-    "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-    "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto.",
-    "source": "The Block",
-    "time": "12/1/2026, 7:50:01 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-    "category": "Markets"
-  },
-  {
-    "title": "52 Week Lows; Last Bidder Standing",
-    "summary": "52-Week Lows Crypto’s total market capitalization has hit a 52-week low, now at $2.19 trillion, down from $3.18 trillion a year ago, representing a 31% drawdown. Bitcoin, the largest asset in the class, now accounts for $1.2 trillion. This sell-off comes after crypto briefly recovered over the summer period, during which total market capitalization rose […]",
-    "source": "The Block",
-    "time": "12/1/2026, 5:54:44 PM",
-    "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
-    "category": "Markets"
-  },
-  {
-    "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
-    "summary": "World Liberty said it has no plans to use WLFI as collateral in the future and it intends to pay its remaining $7.43 million USD1 debt.",
-    "source": "The Block",
-    "time": "12/1/2026, 5:45:47 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
-    "category": "Markets"
-  },
-  {
-    "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
-    "summary": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming.",
-    "source": "The Block",
-    "time": "12/1/2026, 5:29:19 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
     "category": "Markets"
   }
 ]
