@@ -1,5 +1,29 @@
 [
   {
+    "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+    "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
+    "source": "CoinDesk",
+    "time": "12/2/2026, 6:16:57 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+    "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
+    "source": "CoinDesk",
+    "time": "12/2/2026, 5:49:30 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+    "category": "Markets"
+  },
+  {
+    "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+    "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
+    "source": "CoinDesk",
+    "time": "12/2/2026, 5:39:13 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+    "category": "Markets"
+  },
+  {
     "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
     "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
     "source": "CoinDesk",
@@ -40,35 +64,27 @@
     "category": "Markets"
   },
   {
-    "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-    "summary": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money.",
-    "source": "CoinDesk",
-    "time": "12/1/2026, 3:05:47 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-    "category": "Markets"
-  },
-  {
-    "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-    "summary": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
-    "source": "CoinDesk",
-    "time": "12/1/2026, 2:00:00 PM",
-    "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-    "summary": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik Buterin says the tools crypto uses to keep data private are now on shakier ground.",
-    "source": "CoinDesk",
-    "time": "12/1/2026, 1:55:42 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-    "category": "Markets"
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+    "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
     "source": "CoinTelegraph",
-    "time": "12/1/2026, 11:48:37 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/2/2026, 5:57:34 AM",
+    "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+    "summary": "Amazon is entering an open-weight AI market that are being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
+    "source": "CoinTelegraph",
+    "time": "12/2/2026, 2:42:59 AM",
+    "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+    "summary": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
+    "source": "CoinTelegraph",
+    "time": "12/2/2026, 12:23:33 AM",
+    "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -109,22 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/1/2026, 6:19:37 PM",
     "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-    "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
-    "source": "CoinTelegraph",
-    "time": "12/1/2026, 6:09:16 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "ECB digital euro initiative draws interest from 130 institutions",
-    "summary": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays.",
-    "source": "CoinTelegraph",
-    "time": "12/1/2026, 2:53:35 PM",
-    "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,22 @@
     "category": "Markets"
   },
   {
+    "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
+    "summary": "In today's newsletter, bitcoin ETFs see record $6.2 billion in monthly outflows; Fidelity confirms Hyperliquid Fund trust filing; and more.",
+    "source": "The Block",
+    "time": "12/2/2026, 6:11:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+    "category": "Markets"
+  },
+  {
+    "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
+    "summary": "Paolo Ardoino says the roughly $3 billion Tether has invested is now worth over $20 billion, with AI a priority next year.",
+    "source": "The Block",
+    "time": "12/2/2026, 3:19:17 AM",
+    "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+    "category": "Markets"
+  },
+  {
     "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
     "summary": "The Senate Banking Committee voted to send President Donald Trump's commissioner picks at the SEC to a full Senate vote.",
     "source": "The Block",
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/1/2026, 5:29:19 PM",
     "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-    "category": "Markets"
-  },
-  {
-    "title": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027",
-    "summary": "Democratic Reps. Steven Horsford and Josh Gottheimer voiced their optimism that lawmakers could revisit some version of the Clarity Act.",
-    "source": "The Block",
-    "time": "12/1/2026, 5:13:41 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
-    "category": "Markets"
-  },
-  {
-    "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
-    "summary": "Uphold completed its acquisition of DLT Finance, gaining nine MiFID licenses and MiCA authorization to offer tokenized securities in Europe.",
-    "source": "The Block",
-    "time": "12/1/2026, 4:44:02 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
     "category": "Markets"
   }
 ]
