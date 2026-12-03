@@ -1,5 +1,53 @@
 [
   {
+    "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+    "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
+    "source": "CoinDesk",
+    "time": "12/3/2026, 11:00:49 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+    "category": "Markets"
+  },
+  {
+    "title": "Four 'Satoshi-era' wallets move 50 BTC each after NSA quantum alert",
+    "summary": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA warning on quantum-resistant tech.",
+    "source": "CoinDesk",
+    "time": "12/3/2026, 9:56:27 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+    "category": "Markets"
+  },
+  {
+    "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+    "summary": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the warning means for Bitcoin and Ethereum, and why researchers disagree over the risks.",
+    "source": "CoinDesk",
+    "time": "12/3/2026, 8:28:07 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+    "category": "Markets"
+  },
+  {
+    "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+    "summary": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow.",
+    "source": "CoinDesk",
+    "time": "12/3/2026, 7:46:21 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+    "summary": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment.",
+    "source": "CoinDesk",
+    "time": "12/3/2026, 6:45:09 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+    "category": "Markets"
+  },
+  {
+    "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+    "summary": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed.",
+    "source": "CoinDesk",
+    "time": "12/3/2026, 6:14:43 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+    "category": "Markets"
+  },
+  {
     "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
     "summary": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said.",
     "source": "CoinDesk",
@@ -16,51 +64,35 @@
     "category": "Markets"
   },
   {
-    "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-    "summary": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source.",
-    "source": "CoinDesk",
-    "time": "12/2/2026, 8:48:01 PM",
-    "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+    "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+    "summary": "Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.",
+    "source": "CoinTelegraph",
+    "time": "12/3/2026, 10:13:18 AM",
+    "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-    "summary": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions.",
-    "source": "CoinDesk",
-    "time": "12/2/2026, 8:41:58 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+    "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+    "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
+    "source": "CoinTelegraph",
+    "time": "12/3/2026, 9:21:03 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-    "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
-    "source": "CoinDesk",
-    "time": "12/2/2026, 5:54:36 PM",
-    "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/3/2026, 7:00:00 AM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-    "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin payments growth.",
-    "source": "CoinDesk",
-    "time": "12/2/2026, 5:00:00 PM",
-    "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-    "category": "Markets"
-  },
-  {
-    "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-    "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
-    "source": "CoinDesk",
-    "time": "12/2/2026, 4:52:58 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-    "category": "Markets"
-  },
-  {
-    "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-    "summary": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union.",
-    "source": "CoinDesk",
-    "time": "12/2/2026, 4:36:49 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+    "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+    "summary": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.",
+    "source": "CoinTelegraph",
+    "time": "12/3/2026, 6:46:06 AM",
+    "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -80,14 +112,6 @@
     "category": "Markets"
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "12/2/2026, 11:18:54 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
     "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
     "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
     "source": "CoinTelegraph",
@@ -104,27 +128,19 @@
     "category": "Markets"
   },
   {
-    "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-    "summary": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering.",
-    "source": "CoinTelegraph",
-    "time": "12/2/2026, 10:33:40 PM",
-    "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+    "summary": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
+    "source": "Decrypt",
+    "time": "12/3/2026, 11:12:22 AM",
+    "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
     "category": "Markets"
   },
   {
-    "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-    "summary": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
-    "source": "CoinTelegraph",
-    "time": "12/2/2026, 9:18:37 PM",
-    "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
-    "source": "CoinTelegraph",
-    "time": "12/2/2026, 8:54:42 PM",
-    "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+    "summary": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.",
+    "source": "Decrypt",
+    "time": "12/3/2026, 10:20:35 AM",
+    "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
     "category": "Markets"
   },
   {
@@ -176,19 +192,35 @@
     "category": "Markets"
   },
   {
-    "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-    "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
-    "source": "Decrypt",
-    "time": "12/2/2026, 6:36:03 PM",
-    "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+    "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+    "summary": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
+    "source": "The Block",
+    "time": "12/3/2026, 11:45:13 AM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-    "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
-    "source": "Decrypt",
-    "time": "12/2/2026, 6:06:03 PM",
-    "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+    "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+    "summary": "Analysts linked the wave of transfers to the ongoing discussions of a potential AI-quantum computing threat to crypto.",
+    "source": "The Block",
+    "time": "12/3/2026, 10:55:28 AM",
+    "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+    "category": "Markets"
+  },
+  {
+    "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
+    "summary": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.",
+    "source": "The Block",
+    "time": "12/3/2026, 7:54:20 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+    "category": "Markets"
+  },
+  {
+    "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
+    "summary": "In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more.",
+    "source": "The Block",
+    "time": "12/3/2026, 6:40:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
     "category": "Markets"
   },
   {
@@ -221,38 +253,6 @@
     "source": "The Block",
     "time": "12/2/2026, 8:37:24 PM",
     "link": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
-    "category": "Markets"
-  },
-  {
-    "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
-    "summary": "Telegram is growing its onchain ecosystem as TON shifts its focus toward Gram's utility.",
-    "source": "The Block",
-    "time": "12/2/2026, 8:10:50 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
-    "category": "Markets"
-  },
-  {
-    "title": "B2C2 wins BitLicense for New York OTC crypto trading",
-    "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions.",
-    "source": "The Block",
-    "time": "12/2/2026, 7:00:00 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
-    "category": "Markets"
-  },
-  {
-    "title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
-    "summary": "GoMining paid $7M for the 17 MW Caprock Bitcoin mining site in Reeves County, Texas. It's the firm's first wholly owned U.S. facility.",
-    "source": "The Block",
-    "time": "12/2/2026, 6:10:01 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
-    "category": "Markets"
-  },
-  {
-    "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
-    "summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.",
-    "source": "The Block",
-    "time": "12/2/2026, 5:50:18 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
     "category": "Markets"
   }
 ]
