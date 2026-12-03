@@ -398,5 +398,10 @@
     "timestamp": "2026-12-04 00:07:33",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-12-04_00-00-19.mp4"
+  },
+  {
+    "timestamp": "2026-12-04 00:07:38",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Bitcoin bounces 8% from $50.7K low as analyst lays"
   }
 ]
