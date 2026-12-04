@@ -433,5 +433,10 @@
     "timestamp": "2026-12-05 00:08:12",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin exchange inflows reach highest level since"
+  },
+  {
+    "timestamp": "2026-12-05 00:08:49",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: Bitcoin exchange inflows reach highest level since"
   }
 ]
