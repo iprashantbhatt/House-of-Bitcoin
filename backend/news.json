@@ -1,5 +1,61 @@
 [
   {
+    "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+    "summary": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
+    "source": "CoinDesk",
+    "time": "12/4/2026, 11:45:01 AM",
+    "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+    "category": "Markets"
+  },
+  {
+    "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+    "summary": "The AI developer's revenue ended November about 20% below an internal target, renewing concerns about whether sales can justify the industry’s spending on chips and data centers.",
+    "source": "CoinDesk",
+    "time": "12/4/2026, 11:27:10 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+    "category": "Markets"
+  },
+  {
+    "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+    "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
+    "source": "CoinDesk",
+    "time": "12/4/2026, 10:41:21 AM",
+    "link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+    "category": "Markets"
+  },
+  {
+    "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+    "summary": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
+    "source": "CoinDesk",
+    "time": "12/4/2026, 7:48:07 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+    "category": "Markets"
+  },
+  {
+    "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+    "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.",
+    "source": "CoinDesk",
+    "time": "12/4/2026, 7:05:43 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+    "category": "Markets"
+  },
+  {
+    "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+    "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
+    "source": "CoinDesk",
+    "time": "12/4/2026, 5:53:55 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+    "category": "Markets"
+  },
+  {
+    "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
+    "source": "CoinDesk",
+    "time": "12/4/2026, 5:16:22 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+    "category": "Markets"
+  },
+  {
     "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
     "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
     "source": "CoinDesk",
@@ -8,59 +64,59 @@
     "category": "Markets"
   },
   {
-    "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-    "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
-    "source": "CoinDesk",
-    "time": "12/3/2026, 7:27:37 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+    "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+    "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
+    "source": "CoinTelegraph",
+    "time": "12/4/2026, 11:54:21 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-    "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
-    "source": "CoinDesk",
-    "time": "12/3/2026, 6:03:38 PM",
-    "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+    "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+    "summary": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.",
+    "source": "CoinTelegraph",
+    "time": "12/4/2026, 10:40:24 AM",
+    "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-    "summary": "",
-    "source": "CoinDesk",
-    "time": "12/3/2026, 5:00:00 PM",
-    "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+    "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+    "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
+    "source": "CoinTelegraph",
+    "time": "12/4/2026, 8:52:32 AM",
+    "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-    "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
-    "source": "CoinDesk",
-    "time": "12/3/2026, 4:26:36 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+    "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+    "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
+    "source": "CoinTelegraph",
+    "time": "12/4/2026, 8:17:55 AM",
+    "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-    "summary": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
-    "source": "CoinDesk",
-    "time": "12/3/2026, 3:32:11 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/4/2026, 7:00:00 AM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Sequoia backs new crypto trading tech platform Twilight ",
-    "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
-    "source": "CoinDesk",
-    "time": "12/3/2026, 3:00:00 PM",
-    "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+    "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+    "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
+    "source": "CoinTelegraph",
+    "time": "12/4/2026, 5:52:59 AM",
+    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-    "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
-    "source": "CoinDesk",
-    "time": "12/3/2026, 2:45:02 PM",
-    "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+    "title": "Trump signs law making data centers pay their own grid costs",
+    "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.",
+    "source": "CoinTelegraph",
+    "time": "12/4/2026, 1:37:19 AM",
+    "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -72,59 +128,11 @@
     "category": "Markets"
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "12/3/2026, 11:21:25 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-    "summary": "Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.",
-    "source": "CoinTelegraph",
-    "time": "12/3/2026, 11:10:02 PM",
-    "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-    "summary": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
-    "source": "CoinTelegraph",
-    "time": "12/3/2026, 10:58:24 PM",
-    "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-    "summary": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
-    "source": "CoinTelegraph",
-    "time": "12/3/2026, 10:09:19 PM",
-    "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-    "summary": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
-    "source": "CoinTelegraph",
-    "time": "12/3/2026, 9:19:09 PM",
-    "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-    "summary": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
-    "source": "CoinTelegraph",
-    "time": "12/3/2026, 7:49:01 PM",
-    "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-    "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
-    "source": "CoinTelegraph",
-    "time": "12/3/2026, 7:06:57 PM",
-    "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+    "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support.",
+    "source": "Decrypt",
+    "time": "12/4/2026, 11:36:15 AM",
+    "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
     "category": "Markets"
   },
   {
@@ -184,11 +192,27 @@
     "category": "Markets"
   },
   {
-    "title": "This Week, Crypto Remembered What Its Name Means",
-    "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
-    "source": "Decrypt",
-    "time": "12/3/2026, 5:31:02 PM",
-    "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+    "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+    "summary": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets.",
+    "source": "The Block",
+    "time": "12/4/2026, 11:52:21 AM",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
+    "category": "Markets"
+  },
+  {
+    "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+    "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+    "source": "The Block",
+    "time": "12/4/2026, 8:25:25 AM",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+    "category": "Markets"
+  },
+  {
+    "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+    "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+    "source": "The Block",
+    "time": "12/4/2026, 7:00:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
     "category": "Markets"
   },
   {
@@ -229,30 +253,6 @@
     "source": "The Block",
     "time": "12/3/2026, 6:56:30 PM",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-    "category": "Markets"
-  },
-  {
-    "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
-    "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
-    "source": "The Block",
-    "time": "12/3/2026, 6:50:49 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
-    "category": "Markets"
-  },
-  {
-    "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
-    "summary": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
-    "source": "The Block",
-    "time": "12/3/2026, 5:30:00 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-    "category": "Markets"
-  },
-  {
-    "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
-    "summary": "Sky co-founder Rune Christensen resigned from the Sky Frontier Foundation board but will remain an advisor.",
-    "source": "The Block",
-    "time": "12/3/2026, 5:14:36 PM",
-    "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
     "category": "Markets"
   }
 ]
