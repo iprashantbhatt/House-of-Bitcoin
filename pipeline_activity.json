@@ -408,5 +408,10 @@
     "timestamp": "2026-12-04 00:08:23",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin bounces 8% from $50.7K low as analyst lays"
+  },
+  {
+    "timestamp": "2026-12-04 12:01:02",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
