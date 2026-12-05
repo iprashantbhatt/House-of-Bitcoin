@@ -1,5 +1,53 @@
 [
   {
+    "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+    "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 10:00:00 AM",
+    "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 3:11:09 AM",
+    "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+    "category": "Markets"
+  },
+  {
+    "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+    "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 2:33:03 AM",
+    "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+    "category": "Markets"
+  },
+  {
+    "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+    "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 12:59:34 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+    "category": "Markets"
+  },
+  {
+    "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+    "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 12:51:40 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+    "category": "Markets"
+  },
+  {
+    "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+    "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 12:08:22 AM",
+    "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+    "category": "Markets"
+  },
+  {
     "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
     "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
     "source": "CoinDesk",
@@ -16,51 +64,19 @@
     "category": "Markets"
   },
   {
-    "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
-    "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
-    "source": "CoinDesk",
-    "time": "12/4/2026, 5:40:07 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+    "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+    "source": "CoinTelegraph",
+    "time": "12/5/2026, 11:23:00 AM",
+    "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-    "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
-    "source": "CoinDesk",
-    "time": "12/4/2026, 4:10:31 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-    "category": "Markets"
-  },
-  {
-    "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-    "summary": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
-    "source": "CoinDesk",
-    "time": "12/4/2026, 2:32:32 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-    "category": "Markets"
-  },
-  {
-    "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-    "summary": "Your day-ahead look for Dec. 4, 2026",
-    "source": "CoinDesk",
-    "time": "12/4/2026, 1:17:26 PM",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-    "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
-    "source": "CoinDesk",
-    "time": "12/4/2026, 12:55:07 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-    "category": "Markets"
-  },
-  {
-    "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-    "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
-    "source": "CoinDesk",
-    "time": "12/4/2026, 12:20:46 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+    "source": "CoinTelegraph",
+    "time": "12/5/2026, 8:46:00 AM",
+    "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -109,22 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/4/2026, 9:15:03 PM",
     "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Token Terminal to acquire Artemis’ crypto data business",
-    "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
-    "source": "CoinTelegraph",
-    "time": "12/4/2026, 8:52:10 PM",
-    "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "CFTC sets out public-interest test for prediction markets",
-    "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
-    "source": "CoinTelegraph",
-    "time": "12/4/2026, 6:48:49 PM",
-    "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,22 @@
     "category": "Markets"
   },
   {
+    "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+    "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+    "source": "The Block",
+    "time": "12/5/2026, 5:31:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+    "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
+    "source": "The Block",
+    "time": "12/5/2026, 2:48:30 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+    "category": "Markets"
+  },
+  {
     "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
     "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
     "source": "The Block",
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/4/2026, 8:15:59 PM",
     "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-    "category": "Markets"
-  },
-  {
-    "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-    "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
-    "source": "The Block",
-    "time": "12/4/2026, 7:22:11 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-    "category": "Markets"
-  },
-  {
-    "title": "CFTC moves to cement sports betting oversight with public interest rule",
-    "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
-    "source": "The Block",
-    "time": "12/4/2026, 5:49:11 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
     "category": "Markets"
   }
 ]
