@@ -458,5 +458,10 @@
     "timestamp": "2026-12-06 00:06:49",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-12-06_00-00-21.mp4"
+  },
+  {
+    "timestamp": "2026-12-06 00:06:55",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Bitcoin price tags $50K as developers pledge Janua"
   }
 ]
