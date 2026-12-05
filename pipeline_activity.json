@@ -438,5 +438,10 @@
     "timestamp": "2026-12-05 00:08:49",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin exchange inflows reach highest level since"
+  },
+  {
+    "timestamp": "2026-12-05 12:00:47",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
