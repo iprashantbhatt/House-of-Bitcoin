@@ -1,5 +1,37 @@
 [
   {
+    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 6:56:00 PM",
+    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "category": "Markets"
+  },
+  {
+    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+    "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 5:10:48 PM",
+    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "category": "Markets"
+  },
+  {
+    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+    "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 3:28:51 PM",
+    "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "category": "Markets"
+  },
+  {
+    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+    "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+    "source": "CoinDesk",
+    "time": "12/5/2026, 2:00:00 PM",
+    "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+    "category": "Markets"
+  },
+  {
     "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
     "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
     "source": "CoinDesk",
@@ -32,35 +64,19 @@
     "category": "Markets"
   },
   {
-    "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-    "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
-    "source": "CoinDesk",
-    "time": "12/5/2026, 12:51:40 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/5/2026, 3:31:00 PM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-    "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
-    "source": "CoinDesk",
-    "time": "12/5/2026, 12:08:22 AM",
-    "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-    "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
-    "source": "CoinDesk",
-    "time": "12/4/2026, 9:22:40 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-    "category": "Markets"
-  },
-  {
-    "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-    "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
-    "source": "CoinDesk",
-    "time": "12/4/2026, 6:11:04 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+    "source": "CoinTelegraph",
+    "time": "12/5/2026, 3:23:00 PM",
+    "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -88,14 +104,6 @@
     "category": "Markets"
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "12/4/2026, 11:28:34 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
     "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
     "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
     "source": "CoinTelegraph",
@@ -120,11 +128,27 @@
     "category": "Markets"
   },
   {
-    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-    "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-    "source": "CoinTelegraph",
-    "time": "12/4/2026, 9:15:03 PM",
-    "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+    "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+    "source": "Decrypt",
+    "time": "12/5/2026, 6:01:02 PM",
+    "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "category": "Markets"
+  },
+  {
+    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+    "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+    "source": "Decrypt",
+    "time": "12/5/2026, 5:01:02 PM",
+    "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+    "category": "Markets"
+  },
+  {
+    "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+    "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+    "source": "Decrypt",
+    "time": "12/5/2026, 3:01:04 PM",
+    "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
     "category": "Markets"
   },
   {
@@ -168,27 +192,27 @@
     "category": "Markets"
   },
   {
-    "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-    "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-    "source": "Decrypt",
-    "time": "12/4/2026, 6:36:03 PM",
-    "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+    "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+    "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+    "source": "The Block",
+    "time": "12/5/2026, 10:31:28 PM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
     "category": "Markets"
   },
   {
-    "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-    "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
-    "source": "Decrypt",
-    "time": "12/4/2026, 5:57:10 PM",
-    "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+    "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+    "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+    "source": "The Block",
+    "time": "12/5/2026, 8:26:21 PM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
     "category": "Markets"
   },
   {
-    "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-    "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
-    "source": "Decrypt",
-    "time": "12/4/2026, 4:45:42 PM",
-    "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+    "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+    "source": "The Block",
+    "time": "12/5/2026, 5:46:36 PM",
+    "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
     "category": "Markets"
   },
   {
@@ -229,30 +253,6 @@
     "source": "The Block",
     "time": "12/4/2026, 10:46:45 PM",
     "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-    "category": "Markets"
-  },
-  {
-    "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
-    "summary": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.",
-    "source": "The Block",
-    "time": "12/4/2026, 9:37:43 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
-    "category": "Markets"
-  },
-  {
-    "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
-    "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
-    "source": "The Block",
-    "time": "12/4/2026, 8:40:40 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
-    "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
-    "source": "The Block",
-    "time": "12/4/2026, 8:15:59 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
     "category": "Markets"
   }
 ]
