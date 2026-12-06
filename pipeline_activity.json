@@ -488,5 +488,10 @@
     "timestamp": "2026-12-07 00:08:33",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-12-07_00-00-21.mp4"
+  },
+  {
+    "timestamp": "2026-12-07 00:08:38",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Bitcoin just touched the price level to go long ag"
   }
 ]
