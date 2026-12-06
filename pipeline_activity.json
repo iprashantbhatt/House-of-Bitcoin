@@ -478,5 +478,10 @@
     "timestamp": "2026-12-07 00:00:19",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Bitcoin just touched the price level to go long ag"
+  },
+  {
+    "timestamp": "2026-12-07 00:00:55",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
