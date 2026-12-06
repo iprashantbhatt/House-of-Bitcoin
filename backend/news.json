@@ -1,6 +1,22 @@
 [
   {
-    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto ",
+    "summary": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?",
+    "source": "CoinDesk",
+    "time": "12/6/2026, 8:30:00 PM",
+    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "category": "Markets"
+  },
+  {
+    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse ",
+    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+    "source": "CoinDesk",
+    "time": "12/6/2026, 5:31:23 PM",
+    "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
     "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
     "source": "CoinDesk",
     "time": "12/5/2026, 6:56:00 PM",
@@ -48,19 +64,27 @@
     "category": "Markets"
   },
   {
-    "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-    "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
-    "source": "CoinDesk",
-    "time": "12/5/2026, 2:33:03 AM",
-    "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/6/2026, 3:20:00 PM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-    "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
-    "source": "CoinDesk",
-    "time": "12/5/2026, 12:59:34 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+    "title": "Payward wins conditional OCC approval for US national trust bank",
+    "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+    "source": "CoinTelegraph",
+    "time": "12/6/2026, 3:08:00 PM",
+    "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "France’s DeFi liability proposal could leave platforms paying",
+    "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+    "source": "CoinTelegraph",
+    "time": "12/6/2026, 3:00:00 PM",
+    "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -77,14 +101,6 @@
     "source": "CoinTelegraph",
     "time": "12/6/2026, 8:40:00 AM",
     "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "12/5/2026, 3:31:00 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -112,19 +128,35 @@
     "category": "Markets"
   },
   {
-    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-    "source": "CoinTelegraph",
-    "time": "12/4/2026, 11:46:06 PM",
-    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+    "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+    "source": "Decrypt",
+    "time": "12/6/2026, 5:01:03 PM",
+    "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
     "category": "Markets"
   },
   {
-    "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-    "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
-    "source": "CoinTelegraph",
-    "time": "12/4/2026, 10:48:33 PM",
-    "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+    "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+    "source": "Decrypt",
+    "time": "12/6/2026, 4:18:20 PM",
+    "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "category": "Markets"
+  },
+  {
+    "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+    "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+    "source": "Decrypt",
+    "time": "12/6/2026, 3:01:02 PM",
+    "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+    "category": "Markets"
+  },
+  {
+    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+    "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+    "source": "Decrypt",
+    "time": "12/6/2026, 12:37:58 PM",
+    "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
     "category": "Markets"
   },
   {
@@ -160,35 +192,35 @@
     "category": "Markets"
   },
   {
-    "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-    "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
-    "source": "Decrypt",
-    "time": "12/4/2026, 10:05:03 PM",
-    "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+    "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+    "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+    "source": "The Block",
+    "time": "12/6/2026, 11:39:01 PM",
+    "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
     "category": "Markets"
   },
   {
-    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-    "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
-    "source": "Decrypt",
-    "time": "12/4/2026, 9:06:06 PM",
-    "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+    "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+    "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+    "source": "The Block",
+    "time": "12/6/2026, 10:53:21 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-    "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-    "source": "Decrypt",
-    "time": "12/4/2026, 7:44:59 PM",
-    "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+    "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+    "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+    "source": "The Block",
+    "time": "12/6/2026, 9:13:40 PM",
+    "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
     "category": "Markets"
   },
   {
-    "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-    "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
-    "source": "Decrypt",
-    "time": "12/4/2026, 7:15:47 PM",
-    "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+    "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+    "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+    "source": "The Block",
+    "time": "12/6/2026, 6:14:44 PM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
     "category": "Markets"
   },
   {
@@ -221,38 +253,6 @@
     "source": "The Block",
     "time": "12/5/2026, 5:31:00 AM",
     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-    "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
-    "source": "The Block",
-    "time": "12/5/2026, 2:48:30 AM",
-    "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-    "category": "Markets"
-  },
-  {
-    "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-    "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
-    "source": "The Block",
-    "time": "12/4/2026, 11:50:41 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-    "category": "Markets"
-  },
-  {
-    "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-    "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
-    "source": "The Block",
-    "time": "12/4/2026, 11:13:31 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-    "category": "Markets"
-  },
-  {
-    "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-    "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
-    "source": "The Block",
-    "time": "12/4/2026, 10:46:45 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
     "category": "Markets"
   }
 ]
