@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 13:55:46",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: BlackRock’s IBIT loses record $541M amid Anthropic"
-  },
-  {
     "timestamp": "2026-11-21 13:56:39",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: BlackRock’s IBIT loses record $541M amid Anthropic"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-08 00:00:43",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
+  },
+  {
+    "timestamp": "2026-12-08 00:06:46",
+    "step": "VIDEO-RENDER",
+    "details": "Rendered short: hob_final_2026-12-08_00-00-22.mp4"
   }
 ]
