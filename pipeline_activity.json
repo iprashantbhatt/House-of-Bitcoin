@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 13:49:28",
-    "step": "SITE-UPDATE",
-    "details": "Updated HOB portal: BlackRock’s IBIT loses record $541M amid Anthropic"
-  },
-  {
     "timestamp": "2026-11-21 13:55:41",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-11-21_13-49-30.mp4"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-07 12:01:05",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
+  },
+  {
+    "timestamp": "2026-12-08 00:00:19",
+    "step": "SITE-UPDATE",
+    "details": "Updated HOB portal: Bitcoin treasury firms split on strategy amid mark"
   }
 ]
