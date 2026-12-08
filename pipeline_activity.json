@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22 00:00:57",
-    "step": "IG-CAROUSEL",
-    "details": "Published Instagram Carousel (3 slides)"
-  },
-  {
     "timestamp": "2026-11-22 00:07:18",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-11-22_00-00-21.mp4"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-08 00:07:36",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin treasury firms split on strategy amid mark"
+  },
+  {
+    "timestamp": "2026-12-08 12:00:48",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
