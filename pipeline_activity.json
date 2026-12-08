@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22 12:00:41",
-    "step": "IG-CAROUSEL",
-    "details": "Published Instagram Carousel (3 slides)"
-  },
-  {
     "timestamp": "2026-11-23 00:00:15",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Will Bitcoin’s big rebound hold? More tampered Led"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-09 00:07:45",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-12-09_00-00-33.mp4"
+  },
+  {
+    "timestamp": "2026-12-09 00:07:50",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Bitcoin consolidates near $47K as traders await Fe"
   }
 ]
