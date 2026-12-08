@@ -1,5 +1,29 @@
 [
   {
+    "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+    "summary": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million after the warning, but roughly $422 million remained in the privacy tool.",
+    "source": "CoinDesk",
+    "time": "12/8/2026, 5:02:52 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+    "summary": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or burned.",
+    "source": "CoinDesk",
+    "time": "12/8/2026, 2:27:08 AM",
+    "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+    "category": "Markets"
+  },
+  {
+    "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+    "summary": "A mass confirmation of 103 nominees will include two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets.",
+    "source": "CoinDesk",
+    "time": "12/8/2026, 12:21:40 AM",
+    "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+    "category": "Markets"
+  },
+  {
     "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
     "summary": "The CFTC's new and future regulations negate the need for the Supreme Court to rule on whether prediction markets violate state gambling rules, Kalshi said.",
     "source": "CoinDesk",
@@ -40,27 +64,27 @@
     "category": "Markets"
   },
   {
-    "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
-    "summary": "After a breakthrough year for tokenization, Wall Street faces the task of building liquid markets and bringing new investors onchain.",
-    "source": "CoinDesk",
-    "time": "12/7/2026, 5:37:24 PM",
-    "link": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
+    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
+    "source": "CoinTelegraph",
+    "time": "12/8/2026, 5:57:35 AM",
+    "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
-    "summary": "The acquisition expands the blockchain analytics firm's reach into payments made by AI agents without human intervention.",
-    "source": "CoinDesk",
-    "time": "12/7/2026, 5:32:51 PM",
-    "link": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
+    "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+    "summary": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
+    "source": "CoinTelegraph",
+    "time": "12/8/2026, 4:22:43 AM",
+    "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
-    "summary": "Sudden shocks remain as prevalent as in 2016, exposing trading desks that rely on lower overall volatility to size up bets and set risk limits.",
-    "source": "CoinDesk",
-    "time": "12/7/2026, 5:04:35 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
+    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+    "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
+    "source": "CoinTelegraph",
+    "time": "12/8/2026, 1:57:41 AM",
+    "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -101,30 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/7/2026, 8:56:18 PM",
     "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-    "summary": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
-    "source": "CoinTelegraph",
-    "time": "12/7/2026, 7:29:37 PM",
-    "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-    "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
-    "source": "CoinTelegraph",
-    "time": "12/7/2026, 6:17:35 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-    "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
-    "source": "CoinTelegraph",
-    "time": "12/7/2026, 5:52:29 PM",
-    "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
