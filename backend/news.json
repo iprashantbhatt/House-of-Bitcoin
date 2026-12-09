@@ -1,130 +1,242 @@
 [
   {
-    "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
-    "summary": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.",
+    "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
+    "summary": "Developers found that borrowers catching up on missed payments could be charged interest repeatedly for the same overdue days. A proposed correction is among several changes being made before the XRP Ledger's lending system can launch.",
     "source": "CoinDesk",
-    "time": "12/8/2026, 11:50:56 PM",
-    "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "time": "12/9/2026, 9:07:41 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
     "category": "Markets"
   },
   {
-    "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
-    "summary": "Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and Uniswap.",
+    "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+    "summary": "The foundation has made cryptographic security the top priority for all its staff and is exploring ways to protect both wallets and validators by March 2027.",
     "source": "CoinDesk",
-    "time": "12/8/2026, 7:29:00 PM",
-    "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
+    "time": "12/9/2026, 8:22:00 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
     "category": "Markets"
   },
   {
-    "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-    "summary": "The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts.",
+    "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+    "summary": "An early miner has moved thousands of bitcoin since Dec. 3. None of it has gone to exchanges, according to Kairos Research.",
     "source": "CoinDesk",
-    "time": "12/8/2026, 6:07:13 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+    "time": "12/9/2026, 8:09:51 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
     "category": "Markets"
   },
   {
-    "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-    "summary": "The tech giant said AI could break encryption sooner than expected, raising fresh concerns over crypto security.",
+    "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition ",
+    "summary": "The National Defense Authorization Act also bans members of the intelligence community from using their classified knowledge from trading on prediction markets.",
     "source": "CoinDesk",
-    "time": "12/8/2026, 5:30:22 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+    "time": "12/9/2026, 7:53:45 AM",
+    "link": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
     "category": "Markets"
   },
   {
-    "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-    "summary": "In a new rule and tweaks to other regulations, the regulator suggested new capital and customer protections in tokenization.",
+    "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+    "summary": "The firm is mulling bids well below market-making firm’s previous valuation of upwards of $1 billion, according to two people with knowledge of the matter.",
     "source": "CoinDesk",
-    "time": "12/8/2026, 4:52:56 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+    "time": "12/9/2026, 6:16:10 AM",
+    "link": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
     "category": "Markets"
   },
   {
-    "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-    "summary": "Executives at BlackRock, Morgan Stanley, Fidelity and Schwab outline their digital asset priorities for the coming year.",
+    "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
+    "summary": "Zcash developers have launched a test network running their new quantum-resistant signatures just days after publishing the design. Holders representing about 1.63 million ZEC voted on the upgrade, with 99.95% of participating coins backing faster adoption.",
     "source": "CoinDesk",
-    "time": "12/8/2026, 4:30:25 PM",
-    "link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
+    "time": "12/9/2026, 5:42:33 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
     "category": "Markets"
   },
   {
-    "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-    "summary": "Congress is already gearing up for hearings and investigations in the new year. Crypto won't be spared.",
+    "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+    "summary": "The company said the decision is meant to protect core digital security, while still allowing legitimate work.",
     "source": "CoinDesk",
-    "time": "12/8/2026, 3:21:33 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+    "time": "12/9/2026, 5:25:33 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
     "category": "Markets"
   },
   {
-    "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-    "summary": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle's USDC token has been popular.",
+    "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+    "summary": "Traders pushed the odds of Satoshi moving bitcoin this year above 50% after Arkham briefly identified a 2009 wallet as his. The label was later removed, the odds collapsed and a dispute over the market's outcome remains unresolved.",
     "source": "CoinDesk",
-    "time": "12/8/2026, 2:56:53 PM",
-    "link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+    "time": "12/9/2026, 5:14:03 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+    "category": "Markets"
+  },
+  {
+    "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+    "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
+    "source": "CoinTelegraph",
+    "time": "12/9/2026, 11:01:29 AM",
+    "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+    "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
+    "source": "CoinTelegraph",
+    "time": "12/9/2026, 9:56:39 AM",
+    "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+    "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
+    "source": "CoinTelegraph",
+    "time": "12/9/2026, 9:20:00 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/8/2026, 11:34:51 PM",
+    "time": "12/9/2026, 7:00:00 AM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
-    "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
+    "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+    "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
     "source": "CoinTelegraph",
-    "time": "12/8/2026, 10:19:13 PM",
-    "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/9/2026, 6:44:07 AM",
+    "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-    "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
+    "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+    "summary": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
     "source": "CoinTelegraph",
-    "time": "12/8/2026, 8:36:24 PM",
-    "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/9/2026, 4:20:41 AM",
+    "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-    "summary": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
+    "title": "Anthropic restricts frontier AI models from code-breaking research",
+    "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
     "source": "CoinTelegraph",
-    "time": "12/8/2026, 7:14:25 PM",
-    "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/9/2026, 2:27:31 AM",
+    "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
+    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
     "source": "CoinTelegraph",
-    "time": "12/8/2026, 6:01:59 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/9/2026, 12:35:03 AM",
+    "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-    "summary": "The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.",
-    "source": "CoinTelegraph",
-    "time": "12/8/2026, 5:18:59 PM",
-    "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+    "summary": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025.",
+    "source": "Decrypt",
+    "time": "12/9/2026, 10:49:02 AM",
+    "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
     "category": "Markets"
   },
   {
-    "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-    "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
-    "source": "CoinTelegraph",
-    "time": "12/8/2026, 4:43:28 PM",
-    "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+    "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
+    "source": "Decrypt",
+    "time": "12/8/2026, 10:46:03 PM",
+    "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
     "category": "Markets"
   },
   {
-    "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-    "summary": "Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk.",
-    "source": "CoinTelegraph",
-    "time": "12/8/2026, 4:29:27 PM",
-    "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+    "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
+    "source": "Decrypt",
+    "time": "12/8/2026, 9:36:02 PM",
+    "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+    "category": "Markets"
+  },
+  {
+    "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+    "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
+    "source": "Decrypt",
+    "time": "12/8/2026, 8:46:03 PM",
+    "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+    "category": "Markets"
+  },
+  {
+    "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+    "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
+    "source": "Decrypt",
+    "time": "12/8/2026, 8:16:03 PM",
+    "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+    "category": "Markets"
+  },
+  {
+    "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+    "summary": "Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue mounting.",
+    "source": "Decrypt",
+    "time": "12/8/2026, 7:36:03 PM",
+    "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
+    "category": "Markets"
+  },
+  {
+    "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+    "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+    "source": "Decrypt",
+    "time": "12/8/2026, 6:54:43 PM",
+    "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+    "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+    "source": "Decrypt",
+    "time": "12/8/2026, 5:17:19 PM",
+    "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+    "category": "Markets"
+  },
+  {
+    "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+    "summary": "The Senate version of the bill includes markets tied to sports, military actions, and elections in its prediction market definition.",
+    "source": "The Block",
+    "time": "12/9/2026, 11:45:27 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+    "category": "Markets"
+  },
+  {
+    "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+    "summary": "US spot bitcoin ETFs attracted $418 million as Fidelity's and BlackRock's ETFs led the inflows amid bitcoin price volatility.",
+    "source": "The Block",
+    "time": "12/9/2026, 10:16:31 AM",
+    "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+    "category": "Markets"
+  },
+  {
+    "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+    "summary": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction.",
+    "source": "The Block",
+    "time": "12/9/2026, 10:01:05 AM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+    "category": "Markets"
+  },
+  {
+    "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+    "summary": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
+    "source": "The Block",
+    "time": "12/9/2026, 6:25:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+    "category": "Markets"
+  },
+  {
+    "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+    "summary": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
+    "source": "The Block",
+    "time": "12/9/2026, 5:14:28 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+    "category": "Markets"
+  },
+  {
+    "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+    "summary": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework.",
+    "source": "The Block",
+    "time": "12/9/2026, 4:29:33 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
     "category": "Markets"
   },
   {
@@ -141,54 +253,6 @@
     "source": "The Block",
     "time": "12/8/2026, 11:04:15 PM",
     "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
-    "category": "Markets"
-  },
-  {
-    "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
-    "summary": "The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets.",
-    "source": "The Block",
-    "time": "12/8/2026, 8:38:12 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
-    "category": "Markets"
-  },
-  {
-    "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
-    "summary": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
-    "source": "The Block",
-    "time": "12/8/2026, 8:14:01 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
-    "category": "Markets"
-  },
-  {
-    "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
-    "summary": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
-    "source": "The Block",
-    "time": "12/8/2026, 7:56:21 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
-    "category": "Markets"
-  },
-  {
-    "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
-    "summary": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
-    "source": "The Block",
-    "time": "12/8/2026, 7:09:18 PM",
-    "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
-    "category": "Markets"
-  },
-  {
-    "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
-    "summary": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term.",
-    "source": "The Block",
-    "time": "12/8/2026, 6:21:09 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
-    "category": "Markets"
-  },
-  {
-    "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
-    "summary": "Zcash holders signal support for three measures aimed at mitigating future cryptographic threats.",
-    "source": "The Block",
-    "time": "12/8/2026, 5:35:39 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
     "category": "Markets"
   }
 ]
