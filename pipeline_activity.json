@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 00:07:24",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: Bitcoin rebounds 17% from $55K lows as Nvidia rall"
-  },
-  {
     "timestamp": "2026-11-24 00:08:10",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin rebounds 17% from $55K lows as Nvidia rall"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-11 00:00:17",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Bitcoin sinks to $47K as US inflation data, Fed ou"
+  },
+  {
+    "timestamp": "2026-12-11 00:00:51",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
