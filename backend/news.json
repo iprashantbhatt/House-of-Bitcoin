@@ -1,5 +1,29 @@
 [
   {
+    "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+    "summary": "After spending most of Wednesday above $50,000, bitcoin dropped more than 2% to $48,900.",
+    "source": "CoinDesk",
+    "time": "12/10/2026, 3:23:51 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+    "category": "Markets"
+  },
+  {
+    "title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
+    "summary": "Several crypto-supportive Democrats suggest a way forward, especially among younger members and if it addresses government ethics.",
+    "source": "CoinDesk",
+    "time": "12/10/2026, 12:37:07 AM",
+    "link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
+    "category": "Markets"
+  },
+  {
+    "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
+    "summary": "CISA Chief Counsel Spencer Fisher urged companies to get to work and to communicate with each other as they moved to make their networks more resilient.",
+    "source": "CoinDesk",
+    "time": "12/9/2026, 11:19:59 PM",
+    "link": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
+    "category": "Markets"
+  },
+  {
     "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
     "summary": "Bitcoin slipped back below $50,000 and U.S. stocks declined in the minutes following the decision.",
     "source": "CoinDesk",
@@ -40,27 +64,27 @@
     "category": "Markets"
   },
   {
-    "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
-    "summary": "Crypto activists on X parodied CEO Matthew Prince's Dec. 3 cryptography warning, sparking concerns the internet company had suffered a security breach.",
-    "source": "CoinDesk",
-    "time": "12/9/2026, 6:09:04 PM",
-    "link": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+    "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+    "summary": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
+    "source": "CoinTelegraph",
+    "time": "12/10/2026, 4:03:46 AM",
+    "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-    "summary": "OCC Chief Jonathan Gould said his agency and the Treasury Department will beat the January 18 statutory deadline in finishing the Bank Secrecy Act piece.",
-    "source": "CoinDesk",
-    "time": "12/9/2026, 6:01:14 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+    "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+    "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
+    "source": "CoinTelegraph",
+    "time": "12/10/2026, 2:03:24 AM",
+    "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": " Crypto Long & Short: Crypto had a head start on last week’s security scare",
-    "summary": "Reports that AI models had found a weakness in the cryptography securing Bitcoin and Ethereum helped send bitcoin from nearly $60,000 to just over $40,000 in five days. David Lawant of Anchorage Digital argues the coverage missed the industry’s head start on quantum-resistant signatures and how fast developers moved to deploy them.",
-    "source": "CoinDesk",
-    "time": "12/9/2026, 5:34:25 PM",
-    "link": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
+    "title": "Broadridge pilots stock tokenization for employee shareholders",
+    "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
+    "source": "CoinTelegraph",
+    "time": "12/10/2026, 12:10:25 AM",
+    "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -101,30 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/9/2026, 8:05:45 PM",
     "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-    "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
-    "source": "CoinTelegraph",
-    "time": "12/9/2026, 7:50:41 PM",
-    "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-    "summary": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
-    "source": "CoinTelegraph",
-    "time": "12/9/2026, 7:21:30 PM",
-    "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Wall Street already has the customers crypto wants",
-    "summary": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
-    "source": "CoinTelegraph",
-    "time": "12/9/2026, 6:21:03 PM",
-    "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,22 @@
     "category": "Markets"
   },
   {
+    "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+    "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
+    "source": "The Block",
+    "time": "12/10/2026, 6:20:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+    "category": "Markets"
+  },
+  {
+    "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
+    "summary": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
+    "source": "The Block",
+    "time": "12/10/2026, 4:17:20 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+    "category": "Markets"
+  },
+  {
     "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
     "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in  crypto ETFs",
     "source": "The Block",
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/9/2026, 6:53:01 PM",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
-    "category": "Markets"
-  },
-  {
-    "title": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms",
-    "summary": "Since 2025, the OCC has received 56 de novo charter applications, and has approved 28 of those, while just denying two.",
-    "source": "The Block",
-    "time": "12/9/2026, 6:46:55 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto’s Quantum Selloff",
-    "summary": "Quantum of Selloff The price of Bitcoin fell by nearly 30% in a 3-day span from Wednesday, December 2nd, as it now sits at its lowest point since early 2024. BTC has now lost nearly half of its value year-to-date. Total crypto market cap also fell to $1.7 trillion, more than 60% lower than its […]",
-    "source": "The Block",
-    "time": "12/9/2026, 6:01:58 PM",
-    "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
     "category": "Markets"
   }
 ]
