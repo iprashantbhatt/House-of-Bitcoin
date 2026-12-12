@@ -1,5 +1,53 @@
 [
   {
+    "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+    "summary": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
+    "source": "CoinDesk",
+    "time": "12/12/2026, 7:55:27 PM",
+    "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+    "category": "Markets"
+  },
+  {
+    "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+    "summary": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.",
+    "source": "CoinDesk",
+    "time": "12/12/2026, 6:43:48 PM",
+    "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+    "category": "Markets"
+  },
+  {
+    "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+    "summary": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall.",
+    "source": "CoinDesk",
+    "time": "12/12/2026, 6:16:39 PM",
+    "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+    "category": "Markets"
+  },
+  {
+    "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+    "summary": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust.",
+    "source": "CoinDesk",
+    "time": "12/12/2026, 5:55:48 PM",
+    "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+    "category": "Markets"
+  },
+  {
+    "title": "A 'Darwinian market' is coming, and Fed is the reason",
+    "summary": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar Godbole.",
+    "source": "CoinDesk",
+    "time": "12/12/2026, 4:00:00 PM",
+    "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+    "summary": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.",
+    "source": "CoinDesk",
+    "time": "12/12/2026, 2:38:00 PM",
+    "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+    "category": "Markets"
+  },
+  {
     "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning ",
     "summary": "Talent and capital is gravitating toward artificial intelligence, potentially setting up 2027 as a year for attrition and consolidation.",
     "source": "CoinDesk",
@@ -16,51 +64,19 @@
     "category": "Markets"
   },
   {
-    "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-    "summary": "Sources say the crypto prime broker balked at Payward’s offer.",
-    "source": "CoinDesk",
-    "time": "12/11/2026, 5:03:00 PM",
-    "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/12/2026, 2:19:00 PM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-    "summary": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money.",
-    "source": "CoinDesk",
-    "time": "12/11/2026, 4:54:34 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-    "category": "Markets"
-  },
-  {
-    "title": " Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
-    "summary": "Perps are changing how markets work, and their adoption is accelerating.",
-    "source": "CoinDesk",
-    "time": "12/11/2026, 4:24:33 PM",
-    "link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
-    "category": "Markets"
-  },
-  {
-    "title": "Reports of bitcoin's death have always been greatly exaggerated",
-    "summary": "",
-    "source": "CoinDesk",
-    "time": "12/11/2026, 3:45:41 PM",
-    "link": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-    "summary": "Your day-ahead look for Dec. 11, 2026",
-    "source": "CoinDesk",
-    "time": "12/11/2026, 1:15:38 PM",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
-    "summary": "A Sunday close below $46,492 would break the 2022 record after nine consecutive weekly losses erased roughly 46% of bitcoin’s value.",
-    "source": "CoinDesk",
-    "time": "12/11/2026, 12:02:33 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+    "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+    "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+    "source": "CoinTelegraph",
+    "time": "12/12/2026, 1:02:00 PM",
+    "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -77,14 +93,6 @@
     "source": "CoinTelegraph",
     "time": "12/12/2026, 7:44:00 AM",
     "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "12/11/2026, 10:57:21 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -120,11 +128,11 @@
     "category": "Markets"
   },
   {
-    "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
-    "source": "CoinTelegraph",
-    "time": "12/11/2026, 6:05:44 PM",
-    "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+    "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+    "source": "Decrypt",
+    "time": "12/12/2026, 4:01:03 PM",
+    "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
     "category": "Markets"
   },
   {
@@ -184,11 +192,27 @@
     "category": "Markets"
   },
   {
-    "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-    "summary": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan.",
-    "source": "Decrypt",
-    "time": "12/10/2026, 10:07:22 PM",
-    "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+    "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+    "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+    "source": "The Block",
+    "time": "12/12/2026, 10:12:07 PM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+    "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+    "source": "The Block",
+    "time": "12/12/2026, 8:01:02 PM",
+    "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "category": "Markets"
+  },
+  {
+    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+    "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+    "source": "The Block",
+    "time": "12/12/2026, 5:12:33 PM",
+    "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
     "category": "Markets"
   },
   {
@@ -229,30 +253,6 @@
     "source": "The Block",
     "time": "12/11/2026, 6:00:11 PM",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-    "category": "Markets"
-  },
-  {
-    "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
-    "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000.",
-    "source": "The Block",
-    "time": "12/11/2026, 4:39:24 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-    "category": "Markets"
-  },
-  {
-    "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-    "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today.",
-    "source": "The Block",
-    "time": "12/11/2026, 2:14:57 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-    "category": "Markets"
-  },
-  {
-    "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
-    "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
-    "source": "The Block",
-    "time": "12/11/2026, 12:45:59 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
     "category": "Markets"
   }
 ]
