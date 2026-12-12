@@ -1,5 +1,13 @@
 [
   {
+    "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning ",
+    "summary": "Talent and capital is gravitating toward artificial intelligence, potentially setting up 2027 as a year for attrition and consolidation.",
+    "source": "CoinDesk",
+    "time": "12/12/2026, 12:38:01 AM",
+    "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+    "category": "Markets"
+  },
+  {
     "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
     "summary": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods.",
     "source": "CoinDesk",
@@ -56,11 +64,19 @@
     "category": "Markets"
   },
   {
-    "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
-    "summary": "Crude oil fell to its weakest levels since the summer, but the Fed remains committed to continued monetary tightening.",
-    "source": "CoinDesk",
-    "time": "12/11/2026, 11:27:34 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+    "source": "CoinTelegraph",
+    "time": "12/12/2026, 10:13:00 AM",
+    "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+    "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+    "source": "CoinTelegraph",
+    "time": "12/12/2026, 7:44:00 AM",
+    "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -109,22 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/11/2026, 6:05:44 PM",
     "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-    "summary": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
-    "source": "CoinTelegraph",
-    "time": "12/11/2026, 2:15:00 PM",
-    "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-    "summary": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool.",
-    "source": "CoinTelegraph",
-    "time": "12/11/2026, 1:41:31 PM",
-    "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,14 @@
     "category": "Markets"
   },
   {
+    "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+    "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+    "source": "The Block",
+    "time": "12/12/2026, 6:40:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+    "category": "Markets"
+  },
+  {
     "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
     "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
     "source": "The Block",
@@ -245,14 +253,6 @@
     "source": "The Block",
     "time": "12/11/2026, 12:45:59 PM",
     "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-    "category": "Markets"
-  },
-  {
-    "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-    "summary": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
-    "source": "The Block",
-    "time": "12/11/2026, 10:10:43 AM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
     "category": "Markets"
   }
 ]
