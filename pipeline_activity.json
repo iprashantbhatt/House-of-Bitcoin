@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26 00:10:30",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: Bitcoin falls toward $57K amid US tariff fears, ho"
-  },
-  {
     "timestamp": "2026-11-26 00:11:13",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin falls toward $57K amid US tariff fears, ho"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-13 00:00:21",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Scaramucci says Bitcoin’s price may drop into the "
+  },
+  {
+    "timestamp": "2026-12-13 00:01:08",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
