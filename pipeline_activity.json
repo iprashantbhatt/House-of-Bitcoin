@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 00:07:58",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: 7 bizarre things crypto whales spent a fortune on"
-  },
-  {
     "timestamp": "2026-11-27 00:08:45",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: 7 bizarre things crypto whales spent a fortune on"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-14 00:00:19",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Fidelity’s $340M haul drags Bitcoin ETFs out of sl"
+  },
+  {
+    "timestamp": "2026-12-14 00:01:08",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
