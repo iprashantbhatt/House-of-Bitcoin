@@ -1,5 +1,45 @@
 [
   {
+    "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+    "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in.",
+    "source": "CoinDesk",
+    "time": "12/13/2026, 8:30:00 PM",
+    "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+    "category": "Markets"
+  },
+  {
+    "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+    "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+    "source": "CoinDesk",
+    "time": "12/13/2026, 6:56:09 PM",
+    "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+    "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge.",
+    "source": "CoinDesk",
+    "time": "12/13/2026, 6:32:11 PM",
+    "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+    "category": "Markets"
+  },
+  {
+    "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+    "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them.",
+    "source": "CoinDesk",
+    "time": "12/13/2026, 4:31:17 PM",
+    "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+    "category": "Markets"
+  },
+  {
+    "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+    "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
+    "source": "CoinDesk",
+    "time": "12/13/2026, 4:29:42 PM",
+    "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+    "category": "Markets"
+  },
+  {
     "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
     "summary": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
     "source": "CoinDesk",
@@ -24,107 +64,75 @@
     "category": "Markets"
   },
   {
-    "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-    "summary": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust.",
-    "source": "CoinDesk",
-    "time": "12/12/2026, 5:55:48 PM",
-    "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-    "category": "Markets"
-  },
-  {
-    "title": "A 'Darwinian market' is coming, and Fed is the reason",
-    "summary": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar Godbole.",
-    "source": "CoinDesk",
-    "time": "12/12/2026, 4:00:00 PM",
-    "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-    "summary": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.",
-    "source": "CoinDesk",
-    "time": "12/12/2026, 2:38:00 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-    "category": "Markets"
-  },
-  {
-    "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning ",
-    "summary": "Talent and capital is gravitating toward artificial intelligence, potentially setting up 2027 as a year for attrition and consolidation.",
-    "source": "CoinDesk",
-    "time": "12/12/2026, 12:38:01 AM",
-    "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-    "category": "Markets"
-  },
-  {
-    "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-    "summary": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods.",
-    "source": "CoinDesk",
-    "time": "12/11/2026, 8:29:53 PM",
-    "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-    "category": "Markets"
-  },
-  {
-    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-    "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+    "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+    "summary": "Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.",
     "source": "CoinTelegraph",
-    "time": "12/13/2026, 11:11:00 AM",
-    "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/14/2026, 11:50:07 AM",
+    "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+    "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+    "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
     "source": "CoinTelegraph",
-    "time": "12/13/2026, 8:07:00 AM",
-    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/14/2026, 11:25:49 AM",
+    "link": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
+    "source": "CoinTelegraph",
+    "time": "12/14/2026, 9:13:59 AM",
+    "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
+    "source": "CoinTelegraph",
+    "time": "12/14/2026, 8:36:02 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/12/2026, 2:19:00 PM",
+    "time": "12/14/2026, 6:54:37 AM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-    "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+    "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
     "source": "CoinTelegraph",
-    "time": "12/12/2026, 1:02:00 PM",
-    "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/14/2026, 3:25:13 AM",
+    "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+    "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
     "source": "CoinTelegraph",
-    "time": "12/12/2026, 10:13:00 AM",
-    "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/14/2026, 1:02:43 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-    "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+    "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
     "source": "CoinTelegraph",
-    "time": "12/12/2026, 7:44:00 AM",
-    "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/14/2026, 12:16:27 AM",
+    "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "US lawmaker moves to block CFTC’s prediction market framework",
-    "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
-    "source": "CoinTelegraph",
-    "time": "12/11/2026, 10:52:25 PM",
-    "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-    "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
-    "source": "CoinTelegraph",
-    "time": "12/11/2026, 10:32:38 PM",
-    "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+    "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+    "source": "Decrypt",
+    "time": "12/13/2026, 4:01:03 PM",
+    "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
     "category": "Markets"
   },
   {
@@ -184,11 +192,51 @@
     "category": "Markets"
   },
   {
-    "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-    "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
-    "source": "Decrypt",
-    "time": "12/10/2026, 11:16:03 PM",
-    "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+    "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+    "summary": "Etherscan is still investigating the incident to determine the exact scope and potential impact of the Microsoft vulnerabilities.",
+    "source": "The Block",
+    "time": "12/14/2026, 11:24:52 AM",
+    "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+    "category": "Markets"
+  },
+  {
+    "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+    "summary": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.",
+    "source": "The Block",
+    "time": "12/14/2026, 9:18:02 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+    "category": "Markets"
+  },
+  {
+    "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+    "summary": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
+    "source": "The Block",
+    "time": "12/14/2026, 8:26:27 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+    "summary": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.",
+    "source": "The Block",
+    "time": "12/14/2026, 5:34:37 AM",
+    "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+    "category": "Markets"
+  },
+  {
+    "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+    "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+    "source": "The Block",
+    "time": "12/13/2026, 8:49:19 PM",
+    "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+    "category": "Markets"
+  },
+  {
+    "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+    "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+    "source": "The Block",
+    "time": "12/13/2026, 6:01:42 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
     "category": "Markets"
   },
   {
@@ -205,54 +253,6 @@
     "source": "The Block",
     "time": "12/12/2026, 8:01:02 PM",
     "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-    "category": "Markets"
-  },
-  {
-    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-    "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
-    "source": "The Block",
-    "time": "12/12/2026, 5:12:33 PM",
-    "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-    "category": "Markets"
-  },
-  {
-    "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-    "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
-    "source": "The Block",
-    "time": "12/12/2026, 6:40:00 AM",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-    "category": "Markets"
-  },
-  {
-    "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-    "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
-    "source": "The Block",
-    "time": "12/11/2026, 9:16:59 PM",
-    "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-    "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
-    "source": "The Block",
-    "time": "12/11/2026, 7:39:21 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-    "category": "Markets"
-  },
-  {
-    "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-    "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
-    "source": "The Block",
-    "time": "12/11/2026, 6:51:22 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-    "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
-    "source": "The Block",
-    "time": "12/11/2026, 6:00:11 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
     "category": "Markets"
   }
 ]
