@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 00:00:17",
-    "step": "SITE-UPDATE",
-    "details": "Updated HOB portal: Switzerland’s first spot Bitcoin ETF ticks up 0.6%"
-  },
-  {
     "timestamp": "2026-11-29 00:00:51",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-15 00:06:34",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin slips below $47K as US stocks rise ahead o"
+  },
+  {
+    "timestamp": "2026-12-15 00:07:19",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: Bitcoin slips below $47K as US stocks rise ahead o"
   }
 ]
