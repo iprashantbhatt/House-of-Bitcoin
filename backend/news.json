@@ -1,5 +1,29 @@
 [
   {
+    "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+    "summary": "A technique suggested by MIT could help quantum computers overcome the noise that stand in the way of practical machines.",
+    "source": "CoinDesk",
+    "time": "12/15/2026, 8:53:16 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+    "summary": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.",
+    "source": "CoinDesk",
+    "time": "12/15/2026, 5:42:43 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+    "category": "Markets"
+  },
+  {
+    "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+    "summary": "The states objected in federal court to the federal derivatives regulator's new framework for deciding whether event contracts are good for the public.",
+    "source": "CoinDesk",
+    "time": "12/15/2026, 12:13:16 AM",
+    "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+    "category": "Markets"
+  },
+  {
     "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
     "summary": "The Office of the Comptroller of the Currency intends to meet a January deadline to get stablecoin oversight in place, so it's telling issuers to apply quickly for waivers.",
     "source": "CoinDesk",
@@ -40,35 +64,51 @@
     "category": "Markets"
   },
   {
-    "title": "The bond market is trying to tell us something. Risk assets may not like it",
-    "summary": "Your day-ahead look for Dec. 14, 2026",
-    "source": "CoinDesk",
-    "time": "12/14/2026, 1:15:00 PM",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+    "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+    "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
+    "source": "CoinTelegraph",
+    "time": "12/15/2026, 10:48:27 AM",
+    "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-    "summary": "The move halts BitMart's proposed restructuring plan following its July shutdown.",
-    "source": "CoinDesk",
-    "time": "12/14/2026, 1:14:44 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
-    "category": "Markets"
-  },
-  {
-    "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-    "summary": "Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong.",
-    "source": "CoinDesk",
-    "time": "12/14/2026, 11:54:44 AM",
-    "link": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
+    "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+    "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
+    "source": "CoinTelegraph",
+    "time": "12/15/2026, 8:49:13 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/14/2026, 11:52:54 PM",
+    "time": "12/15/2026, 6:43:28 AM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
+    "source": "CoinTelegraph",
+    "time": "12/15/2026, 6:38:11 AM",
+    "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "US states sue to block CFTC’s new prediction market rule",
+    "summary": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
+    "source": "CoinTelegraph",
+    "time": "12/15/2026, 2:43:07 AM",
+    "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+    "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
+    "source": "CoinTelegraph",
+    "time": "12/15/2026, 12:39:02 AM",
+    "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -88,43 +128,11 @@
     "category": "Markets"
   },
   {
-    "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-    "summary": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
-    "source": "CoinTelegraph",
-    "time": "12/14/2026, 10:27:06 PM",
-    "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-    "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
-    "source": "CoinTelegraph",
-    "time": "12/14/2026, 9:08:57 PM",
-    "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-    "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
-    "source": "CoinTelegraph",
-    "time": "12/14/2026, 7:18:19 PM",
-    "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-    "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
-    "source": "CoinTelegraph",
-    "time": "12/14/2026, 6:27:42 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
-    "source": "CoinTelegraph",
-    "time": "12/14/2026, 2:22:54 PM",
-    "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+    "summary": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
+    "source": "Decrypt",
+    "time": "12/15/2026, 11:40:27 AM",
+    "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
     "category": "Markets"
   },
   {
@@ -184,11 +192,43 @@
     "category": "Markets"
   },
   {
-    "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-    "summary": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
-    "source": "Decrypt",
-    "time": "12/14/2026, 6:06:54 PM",
-    "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+    "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+    "summary": "Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.",
+    "source": "The Block",
+    "time": "12/15/2026, 11:18:41 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+    "summary": "Bitcoin dropped its lowest level in nine days, while a broader sell-off swept across US and Asian equities amid macro uncertainty.",
+    "source": "The Block",
+    "time": "12/15/2026, 9:38:32 AM",
+    "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+    "category": "Markets"
+  },
+  {
+    "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+    "summary": "Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.",
+    "source": "The Block",
+    "time": "12/15/2026, 8:20:59 AM",
+    "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "category": "Markets"
+  },
+  {
+    "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+    "summary": "In today's newsletter, Jack Mallers opposes freezing Satoshi's $47 billion bitcoin stash; dormant bitcoin whale moves $186 million after six years; and more.",
+    "source": "The Block",
+    "time": "12/15/2026, 6:11:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+    "category": "Markets"
+  },
+  {
+    "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+    "summary": "A New York City Council meeting grew contentious between members and executives, with council members threatening legal action.",
+    "source": "The Block",
+    "time": "12/15/2026, 12:59:32 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
     "category": "Markets"
   },
   {
@@ -213,46 +253,6 @@
     "source": "The Block",
     "time": "12/14/2026, 6:01:39 PM",
     "link": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
-    "category": "Markets"
-  },
-  {
-    "title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
-    "summary": "Tether says it froze more than 3,800 wallets with law enforcement, bringing its total to 10,100+ wallets and $7.2 billion in USDT frozen.",
-    "source": "The Block",
-    "time": "12/14/2026, 5:06:08 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
-    "category": "Markets"
-  },
-  {
-    "title": "Trezor shipping partner leak widens to include 114,000 customers",
-    "summary": "Leaked Trezor customer records included years-old customer names and addresses that should have been anonymized.",
-    "source": "The Block",
-    "time": "12/14/2026, 4:23:36 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
-    "summary": "Kraken has launched Onchain Borrow, a product that lets users borrow USDC against their bitcoin without having to sell it.",
-    "source": "The Block",
-    "time": "12/14/2026, 4:16:32 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
-    "category": "Markets"
-  },
-  {
-    "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
-    "summary": "The firm's total ether holdings now stand at approximately 6.11 million ETH, including 5.23 million ETH in staked assets.",
-    "source": "The Block",
-    "time": "12/14/2026, 3:39:11 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
-    "category": "Markets"
-  },
-  {
-    "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-    "summary": "Strategy's latest purchases came during a week that saw bitcoin end a run of nine consecutive weeks of losses.",
-    "source": "The Block",
-    "time": "12/14/2026, 2:08:05 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
     "category": "Markets"
   }
 ]
