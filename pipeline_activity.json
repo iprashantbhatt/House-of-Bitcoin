@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 00:00:51",
-    "step": "IG-CAROUSEL",
-    "details": "Published Instagram Carousel (3 slides)"
-  },
-  {
     "timestamp": "2026-11-29 00:07:38",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-11-29_00-00-20.mp4"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-15 00:07:19",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin slips below $47K as US stocks rise ahead o"
+  },
+  {
+    "timestamp": "2026-12-15 12:00:51",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
