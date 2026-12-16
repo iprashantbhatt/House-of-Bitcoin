@@ -1,5 +1,21 @@
 [
   {
+    "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+    "summary": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through common share issuance.",
+    "source": "CoinDesk",
+    "time": "12/16/2026, 4:20:01 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+    "category": "Markets"
+  },
+  {
+    "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+    "summary": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.",
+    "source": "CoinDesk",
+    "time": "12/15/2026, 10:19:08 PM",
+    "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+    "category": "Markets"
+  },
+  {
     "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
     "summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
     "source": "CoinDesk",
@@ -48,83 +64,67 @@
     "category": "Markets"
   },
   {
-    "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-    "summary": "Your day-ahead look for Dec. 15, 2026",
-    "source": "CoinDesk",
-    "time": "12/15/2026, 1:15:00 PM",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+    "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+    "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+    "source": "CoinTelegraph",
+    "time": "12/16/2026, 11:26:07 AM",
+    "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Live updates: Bitcoin slips below $45,000 as stocks continue to struggle",
-    "summary": "U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary policy.",
-    "source": "CoinDesk",
-    "time": "12/15/2026, 11:46:49 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+    "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+    "source": "CoinTelegraph",
+    "time": "12/16/2026, 11:05:34 AM",
+    "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+    "source": "CoinTelegraph",
+    "time": "12/16/2026, 9:43:09 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+    "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
+    "source": "CoinTelegraph",
+    "time": "12/16/2026, 9:07:29 AM",
+    "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/15/2026, 11:31:49 PM",
+    "time": "12/16/2026, 6:54:59 AM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
+    "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+    "summary": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
     "source": "CoinTelegraph",
-    "time": "12/15/2026, 11:02:20 PM",
-    "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/16/2026, 5:32:00 AM",
+    "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-    "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
+    "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+    "summary": "Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
     "source": "CoinTelegraph",
-    "time": "12/15/2026, 10:47:40 PM",
-    "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/16/2026, 4:29:45 AM",
+    "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-    "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+    "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
     "source": "CoinTelegraph",
-    "time": "12/15/2026, 10:10:26 PM",
-    "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bank of England lays out final terms for sterling stablecoins",
-    "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
-    "source": "CoinTelegraph",
-    "time": "12/15/2026, 9:44:48 PM",
-    "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-    "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-    "source": "CoinTelegraph",
-    "time": "12/15/2026, 8:10:43 PM",
-    "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-    "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
-    "source": "CoinTelegraph",
-    "time": "12/15/2026, 7:19:39 PM",
-    "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
-    "source": "CoinTelegraph",
-    "time": "12/15/2026, 7:03:32 PM",
-    "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/16/2026, 2:55:33 AM",
+    "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,46 @@
     "category": "Markets"
   },
   {
+    "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+    "summary": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
+    "source": "The Block",
+    "time": "12/16/2026, 7:34:54 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
+    "summary": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.",
+    "source": "The Block",
+    "time": "12/16/2026, 6:40:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+    "category": "Markets"
+  },
+  {
+    "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
+    "summary": "Last year, a jury convicted Storm of conspiracy to operate an unlicensed money-transmitting business, but failed to decide on other counts.",
+    "source": "The Block",
+    "time": "12/16/2026, 5:23:00 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+    "category": "Markets"
+  },
+  {
+    "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+    "summary": "Michigan has reached a settlement with Kalshi that resolves a contempt motion alleging the platform violated a preliminary injunction.",
+    "source": "The Block",
+    "time": "12/16/2026, 4:49:09 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+    "category": "Markets"
+  },
+  {
+    "title": "The quantum sell-off and what’s next for crypto liquid funds",
+    "summary": "The quantum sell-off sent bitcoin down nearly 30% in three days. I asked crypto liquid fund managers how they're positioned, how they see the risk and what they're watching next.",
+    "source": "The Block",
+    "time": "12/16/2026, 2:25:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+    "category": "Markets"
+  },
+  {
     "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
     "summary": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
     "source": "The Block",
@@ -213,46 +253,6 @@
     "source": "The Block",
     "time": "12/15/2026, 6:37:29 PM",
     "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-    "category": "Markets"
-  },
-  {
-    "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
-    "summary": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell.",
-    "source": "The Block",
-    "time": "12/15/2026, 5:39:55 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
-    "category": "Markets"
-  },
-  {
-    "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
-    "summary": "K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015.",
-    "source": "The Block",
-    "time": "12/15/2026, 5:05:02 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
-    "category": "Markets"
-  },
-  {
-    "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
-    "summary": "Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform.",
-    "source": "The Block",
-    "time": "12/15/2026, 5:00:00 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
-    "category": "Markets"
-  },
-  {
-    "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
-    "summary": "The Bank of England retained its £40 billion stablecoin issuance cap, alongside stringent reserve requirements and redemption obligations.",
-    "source": "The Block",
-    "time": "12/15/2026, 4:10:47 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
-    "category": "Markets"
-  },
-  {
-    "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
-    "summary": "Ledger detailed the randomness flaw affecting certain crypto wallet apps that could allow attackers to recover private keys.",
-    "source": "The Block",
-    "time": "12/15/2026, 2:59:32 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
     "category": "Markets"
   }
 ]
