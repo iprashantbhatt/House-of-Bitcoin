@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 00:08:52",
-    "step": "VIDEO-RENDER",
-    "details": "Rendered short: hob_final_2026-12-01_00-00-23.mp4"
-  },
-  {
     "timestamp": "2026-12-01 00:08:58",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin misses tech rally as Anthropic reclaims $1"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-17 12:00:49",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
+  },
+  {
+    "timestamp": "2026-12-18 00:00:20",
+    "step": "SITE-UPDATE",
+    "details": "Updated HOB portal: Bitcoin holds above $45K as tech stocks rally, ECB"
   }
 ]
