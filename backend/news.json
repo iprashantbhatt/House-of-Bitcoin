@@ -1,5 +1,21 @@
 [
   {
+    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+    "summary": "Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
+    "source": "CoinDesk",
+    "time": "12/18/2026, 8:52:10 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+    "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
+    "source": "CoinDesk",
+    "time": "12/18/2026, 6:30:56 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+    "category": "Markets"
+  },
+  {
     "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
     "summary": "Block didn’t maintain an effective anti-money laundering program, the DOJ said.",
     "source": "CoinDesk",
@@ -48,19 +64,27 @@
     "category": "Markets"
   },
   {
-    "title": "Bitcoin's scariest signal is here and it has a bullish history",
-    "summary": "Your day-ahead look for Dec. 17, 2026",
-    "source": "CoinDesk",
-    "time": "12/17/2026, 1:22:17 PM",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+    "source": "CoinTelegraph",
+    "time": "12/18/2026, 10:54:19 AM",
+    "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-    "summary": "The Nasdaq rose 4.2% Thursday and the S&P 500 gained 3.2%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
-    "source": "CoinDesk",
-    "time": "12/17/2026, 12:06:15 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+    "source": "CoinTelegraph",
+    "time": "12/18/2026, 8:24:15 AM",
+    "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/18/2026, 7:00:00 AM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -104,27 +128,11 @@
     "category": "Markets"
   },
   {
-    "title": "Japan’s megabanks near stablecoin trading approval: Report",
-    "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-    "source": "CoinTelegraph",
-    "time": "12/17/2026, 9:55:43 PM",
-    "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-    "source": "CoinTelegraph",
-    "time": "12/17/2026, 9:05:06 PM",
-    "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Russia, Brazil move to close gaps in crypto regulation",
-    "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-    "source": "CoinTelegraph",
-    "time": "12/17/2026, 7:45:33 PM",
-    "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+    "summary": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
+    "source": "Decrypt",
+    "time": "12/18/2026, 11:31:02 AM",
+    "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
     "category": "Markets"
   },
   {
@@ -184,11 +192,35 @@
     "category": "Markets"
   },
   {
-    "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-    "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
-    "source": "Decrypt",
-    "time": "12/17/2026, 5:26:58 PM",
-    "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+    "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+    "summary": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
+    "source": "The Block",
+    "time": "12/18/2026, 11:42:08 AM",
+    "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+    "category": "Markets"
+  },
+  {
+    "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+    "summary": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
+    "source": "The Block",
+    "time": "12/18/2026, 10:19:56 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+    "category": "Markets"
+  },
+  {
+    "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+    "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+    "source": "The Block",
+    "time": "12/18/2026, 7:12:39 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+    "category": "Markets"
+  },
+  {
+    "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+    "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+    "source": "The Block",
+    "time": "12/18/2026, 6:40:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
     "category": "Markets"
   },
   {
@@ -221,38 +253,6 @@
     "source": "The Block",
     "time": "12/17/2026, 8:08:48 PM",
     "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-    "category": "Markets"
-  },
-  {
-    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-    "summary": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
-    "source": "The Block",
-    "time": "12/17/2026, 7:05:02 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-    "summary": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework […]",
-    "source": "The Block",
-    "time": "12/17/2026, 6:00:00 PM",
-    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-    "category": "Markets"
-  },
-  {
-    "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-    "summary": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
-    "source": "The Block",
-    "time": "12/17/2026, 5:55:02 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-    "summary": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
-    "source": "The Block",
-    "time": "12/17/2026, 5:28:17 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
     "category": "Markets"
   }
 ]
