@@ -1,7 +1,39 @@
 [
   {
-    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
-    "summary": "Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
+    "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+    "summary": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights.",
+    "source": "CoinDesk",
+    "time": "12/18/2026, 8:09:13 PM",
+    "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+    "category": "Markets"
+  },
+  {
+    "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+    "summary": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also left the company.",
+    "source": "CoinDesk",
+    "time": "12/18/2026, 8:02:37 PM",
+    "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin’s year in summary: More pain, less gain",
+    "summary": "Your day-ahead look for Dec. 18, 2026",
+    "source": "CoinDesk",
+    "time": "12/18/2026, 1:22:40 PM",
+    "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+    "category": "Markets"
+  },
+  {
+    "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
+    "summary": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
+    "source": "CoinDesk",
+    "time": "12/18/2026, 11:37:46 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+    "category": "Markets"
+  },
+  {
+    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+    "summary": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
     "source": "CoinDesk",
     "time": "12/18/2026, 8:52:10 AM",
     "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
@@ -32,227 +64,195 @@
     "category": "Markets"
   },
   {
-    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-    "summary": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.",
-    "source": "CoinDesk",
-    "time": "12/17/2026, 7:00:00 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-    "summary": "",
-    "source": "CoinDesk",
-    "time": "12/17/2026, 5:11:38 PM",
-    "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-    "category": "Markets"
-  },
-  {
-    "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-    "summary": "Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.",
-    "source": "CoinDesk",
-    "time": "12/17/2026, 5:09:17 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-    "category": "Markets"
-  },
-  {
-    "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-    "summary": "Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $1 billion.",
-    "source": "CoinDesk",
-    "time": "12/17/2026, 2:00:00 PM",
-    "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+    "title": "Binance restricts KuCoin transactions following EU sanctions",
+    "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
     "source": "CoinTelegraph",
-    "time": "12/18/2026, 10:54:19 AM",
-    "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
-    "source": "CoinTelegraph",
-    "time": "12/18/2026, 8:24:15 AM",
-    "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/18/2026, 11:05:48 PM",
+    "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/18/2026, 7:00:00 AM",
+    "time": "12/18/2026, 10:58:56 PM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+    "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
     "source": "CoinTelegraph",
-    "time": "12/18/2026, 5:43:46 AM",
-    "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/18/2026, 10:31:21 PM",
+    "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-    "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
     "source": "CoinTelegraph",
-    "time": "12/18/2026, 2:45:14 AM",
-    "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/18/2026, 10:09:22 PM",
+    "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-    "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+    "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
     "source": "CoinTelegraph",
-    "time": "12/18/2026, 1:18:02 AM",
-    "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/18/2026, 9:49:01 PM",
+    "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-    "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+    "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
     "source": "CoinTelegraph",
-    "time": "12/17/2026, 11:02:28 PM",
-    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/18/2026, 9:42:03 PM",
+    "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-    "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
     "source": "CoinTelegraph",
-    "time": "12/17/2026, 10:44:08 PM",
-    "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/18/2026, 6:40:44 PM",
+    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-    "summary": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
+    "title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+    "source": "CoinTelegraph",
+    "time": "12/18/2026, 3:35:31 PM",
+    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+    "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
     "source": "Decrypt",
-    "time": "12/18/2026, 11:31:02 AM",
-    "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+    "time": "12/18/2026, 10:36:02 PM",
+    "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
     "category": "Markets"
   },
   {
-    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-    "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+    "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
     "source": "Decrypt",
-    "time": "12/17/2026, 11:59:41 PM",
-    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+    "time": "12/18/2026, 8:36:02 PM",
+    "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
     "category": "Markets"
   },
   {
-    "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-    "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+    "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
     "source": "Decrypt",
-    "time": "12/17/2026, 11:41:13 PM",
-    "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+    "time": "12/18/2026, 6:52:03 PM",
+    "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
     "category": "Markets"
   },
   {
-    "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
-    "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
+    "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+    "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
     "source": "Decrypt",
-    "time": "12/17/2026, 10:35:52 PM",
-    "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+    "time": "12/18/2026, 6:08:44 PM",
+    "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
     "category": "Markets"
   },
   {
-    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-    "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+    "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
     "source": "Decrypt",
-    "time": "12/17/2026, 9:05:41 PM",
-    "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+    "time": "12/18/2026, 2:18:36 PM",
+    "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
     "category": "Markets"
   },
   {
-    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-    "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+    "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+    "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
     "source": "Decrypt",
-    "time": "12/17/2026, 7:46:03 PM",
-    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+    "time": "12/18/2026, 2:07:43 PM",
+    "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-    "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+    "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+    "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
     "source": "Decrypt",
-    "time": "12/17/2026, 7:01:58 PM",
-    "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+    "time": "12/18/2026, 1:55:58 PM",
+    "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
     "category": "Markets"
   },
   {
-    "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-    "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
+    "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+    "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
     "source": "Decrypt",
-    "time": "12/17/2026, 6:06:05 PM",
-    "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+    "time": "12/18/2026, 12:40:30 PM",
+    "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
     "category": "Markets"
   },
   {
-    "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
-    "summary": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
+    "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+    "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
     "source": "The Block",
-    "time": "12/18/2026, 11:42:08 AM",
-    "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+    "time": "12/18/2026, 11:09:09 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
     "category": "Markets"
   },
   {
-    "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-    "summary": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
+    "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+    "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
     "source": "The Block",
-    "time": "12/18/2026, 10:19:56 AM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+    "time": "12/18/2026, 10:16:29 PM",
+    "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
     "category": "Markets"
   },
   {
-    "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-    "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+    "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+    "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
     "source": "The Block",
-    "time": "12/18/2026, 7:12:39 AM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+    "time": "12/18/2026, 9:48:09 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
     "category": "Markets"
   },
   {
-    "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-    "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+    "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+    "summary": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
     "source": "The Block",
-    "time": "12/18/2026, 6:40:00 AM",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+    "time": "12/18/2026, 7:06:12 PM",
+    "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-    "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
+    "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+    "summary": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
     "source": "The Block",
-    "time": "12/18/2026, 5:44:13 AM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+    "time": "12/18/2026, 5:53:55 PM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
     "category": "Markets"
   },
   {
-    "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-    "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+    "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+    "summary": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
     "source": "The Block",
-    "time": "12/18/2026, 3:36:49 AM",
-    "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+    "time": "12/18/2026, 3:00:00 PM",
+    "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
     "category": "Markets"
   },
   {
-    "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-    "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
+    "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+    "summary": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
     "source": "The Block",
-    "time": "12/17/2026, 9:22:00 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+    "time": "12/18/2026, 3:00:00 PM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
     "category": "Markets"
   },
   {
-    "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-    "summary": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
+    "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+    "summary": "Existing tax reporting requirements have hindered efforts to make trust-based yen stablecoins freely transferable between external wallets.",
     "source": "The Block",
-    "time": "12/17/2026, 8:08:48 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+    "time": "12/18/2026, 12:17:06 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
     "category": "Markets"
   }
 ]
