@@ -1,5 +1,29 @@
 [
   {
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
+    "source": "CoinDesk",
+    "time": "12/19/2026, 4:00:00 PM",
+    "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "category": "Markets"
+  },
+  {
+    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+    "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
+    "source": "CoinDesk",
+    "time": "12/19/2026, 2:00:00 PM",
+    "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
+    "source": "CoinDesk",
+    "time": "12/19/2026, 1:39:00 PM",
+    "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "category": "Markets"
+  },
+  {
     "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
     "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
     "source": "CoinDesk",
@@ -37,30 +61,6 @@
     "source": "CoinDesk",
     "time": "12/18/2026, 11:37:46 AM",
     "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-    "category": "Markets"
-  },
-  {
-    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-    "summary": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
-    "source": "CoinDesk",
-    "time": "12/18/2026, 8:52:10 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-    "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
-    "source": "CoinDesk",
-    "time": "12/18/2026, 6:30:56 AM",
-    "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-    "category": "Markets"
-  },
-  {
-    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-    "summary": "Block didn’t maintain an effective anti-money laundering program, the DOJ said.",
-    "source": "CoinDesk",
-    "time": "12/17/2026, 10:47:02 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
     "category": "Markets"
   },
   {
@@ -128,6 +128,14 @@
     "category": "Markets"
   },
   {
+    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+    "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+    "source": "Decrypt",
+    "time": "12/19/2026, 4:01:03 PM",
+    "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+    "category": "Markets"
+  },
+  {
     "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
     "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
     "source": "Decrypt",
@@ -184,11 +192,19 @@
     "category": "Markets"
   },
   {
-    "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-    "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-    "source": "Decrypt",
-    "time": "12/18/2026, 12:40:30 PM",
-    "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+    "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+    "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+    "source": "The Block",
+    "time": "12/19/2026, 10:47:34 PM",
+    "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+    "category": "Markets"
+  },
+  {
+    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+    "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+    "source": "The Block",
+    "time": "12/19/2026, 7:32:21 PM",
+    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
     "category": "Markets"
   },
   {
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/18/2026, 5:53:55 PM",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-    "category": "Markets"
-  },
-  {
-    "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
-    "summary": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
-    "source": "The Block",
-    "time": "12/18/2026, 3:00:00 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
-    "category": "Markets"
-  },
-  {
-    "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-    "summary": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
-    "source": "The Block",
-    "time": "12/18/2026, 3:00:00 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
     "category": "Markets"
   }
 ]
