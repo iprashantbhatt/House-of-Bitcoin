@@ -1,5 +1,13 @@
 [
   {
+    "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+    "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
+    "source": "CoinDesk",
+    "time": "12/19/2026, 12:42:28 AM",
+    "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+    "category": "Markets"
+  },
+  {
     "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
     "summary": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights.",
     "source": "CoinDesk",
@@ -53,14 +61,6 @@
     "source": "CoinDesk",
     "time": "12/17/2026, 10:47:02 PM",
     "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-    "category": "Markets"
-  },
-  {
-    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-    "summary": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
-    "source": "CoinDesk",
-    "time": "12/17/2026, 9:44:33 PM",
-    "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
     "category": "Markets"
   },
   {
@@ -192,6 +192,14 @@
     "category": "Markets"
   },
   {
+    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+    "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+    "source": "The Block",
+    "time": "12/19/2026, 6:30:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+    "category": "Markets"
+  },
+  {
     "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
     "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
     "source": "The Block",
@@ -245,14 +253,6 @@
     "source": "The Block",
     "time": "12/18/2026, 3:00:00 PM",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-    "category": "Markets"
-  },
-  {
-    "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
-    "summary": "Existing tax reporting requirements have hindered efforts to make trust-based yen stablecoins freely transferable between external wallets.",
-    "source": "The Block",
-    "time": "12/18/2026, 12:17:06 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
     "category": "Markets"
   }
 ]
