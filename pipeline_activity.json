@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 00:00:15",
-    "step": "SITE-UPDATE",
-    "details": "Updated HOB portal: Bitcoin bounces 8% from $50.7K low as analyst lays"
-  },
-  {
     "timestamp": "2026-12-04 00:00:50",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-20 00:07:10",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin developers unveil ‘Waystone’ to protect BT"
+  },
+  {
+    "timestamp": "2026-12-20 00:07:12",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: Bitcoin developers unveil ‘Waystone’ to protect BT"
   }
 ]
