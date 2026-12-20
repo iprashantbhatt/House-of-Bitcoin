@@ -64,6 +64,22 @@
     "category": "Markets"
   },
   {
+    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
+    "source": "CoinTelegraph",
+    "time": "12/20/2026, 10:05:00 AM",
+    "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+    "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+    "source": "CoinTelegraph",
+    "time": "12/20/2026, 8:43:00 AM",
+    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
     "title": "Binance restricts KuCoin transactions following EU sanctions",
     "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
     "source": "CoinTelegraph",
@@ -109,22 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/18/2026, 9:42:03 PM",
     "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-    "source": "CoinTelegraph",
-    "time": "12/18/2026, 6:40:44 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitget secures Dubai license for spot and margin crypto trading",
-    "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
-    "source": "CoinTelegraph",
-    "time": "12/18/2026, 3:35:31 PM",
-    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,14 @@
     "category": "Markets"
   },
   {
+    "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+    "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+    "source": "The Block",
+    "time": "12/20/2026, 12:08:53 AM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+    "category": "Markets"
+  },
+  {
     "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
     "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
     "source": "The Block",
@@ -245,14 +253,6 @@
     "source": "The Block",
     "time": "12/18/2026, 7:06:12 PM",
     "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-    "summary": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
-    "source": "The Block",
-    "time": "12/18/2026, 5:53:55 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
     "category": "Markets"
   }
 ]
