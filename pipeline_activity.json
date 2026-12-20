@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 00:07:38",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: Bitcoin bounces 8% from $50.7K low as analyst lays"
-  },
-  {
     "timestamp": "2026-12-04 00:08:23",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin bounces 8% from $50.7K low as analyst lays"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-21 00:00:17",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle"
+  },
+  {
+    "timestamp": "2026-12-21 00:00:21",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
