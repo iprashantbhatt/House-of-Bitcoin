@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05 12:00:47",
-    "step": "IG-CAROUSEL",
-    "details": "Published Instagram Carousel (3 slides)"
-  },
-  {
     "timestamp": "2026-12-06 00:00:18",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Bitcoin price tags $50K as developers pledge Janua"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-22 00:06:14",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2026-12-22_00-00-21.mp4"
+  },
+  {
+    "timestamp": "2026-12-22 00:06:20",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Bitcoin falls toward $45K as Iran vows to break US"
   }
 ]
