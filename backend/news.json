@@ -1,5 +1,61 @@
 [
   {
+    "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+    "summary": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence.",
+    "source": "CoinDesk",
+    "time": "12/21/2026, 10:18:10 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+    "category": "Markets"
+  },
+  {
+    "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+    "summary": "The agents were assigned to improve computer chip performance but began writing poetry, making music and finding ways to preserve their identities beyond the life of the experiment.",
+    "source": "CoinDesk",
+    "time": "12/21/2026, 9:45:08 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+    "category": "Markets"
+  },
+  {
+    "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+    "summary": "Binance called Ukraine a key market but did not confirm the timeline, saying it was too early to discuss how it might operate under the new rules.",
+    "source": "CoinDesk",
+    "time": "12/21/2026, 6:56:45 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+    "category": "Markets"
+  },
+  {
+    "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+    "summary": "An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's reserves.",
+    "source": "CoinDesk",
+    "time": "12/21/2026, 6:34:26 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+    "summary": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys.",
+    "source": "CoinDesk",
+    "time": "12/21/2026, 6:16:41 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+    "category": "Markets"
+  },
+  {
+    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+    "summary": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
+    "source": "CoinDesk",
+    "time": "12/21/2026, 1:22:02 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+    "category": "Markets"
+  },
+  {
+    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "summary": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+    "source": "CoinDesk",
+    "time": "12/20/2026, 11:21:27 PM",
+    "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+    "category": "Markets"
+  },
+  {
     "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
     "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
     "source": "CoinDesk",
@@ -8,59 +64,59 @@
     "category": "Markets"
   },
   {
-    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-    "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
-    "source": "CoinDesk",
-    "time": "12/19/2026, 2:00:00 PM",
-    "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+    "title": "US Senate confirms four new SEC, CFTC commissioners",
+    "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
+    "source": "CoinTelegraph",
+    "time": "12/21/2026, 11:32:11 AM",
+    "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-    "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
-    "source": "CoinDesk",
-    "time": "12/19/2026, 1:39:00 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+    "summary": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
+    "source": "CoinTelegraph",
+    "time": "12/21/2026, 11:22:30 AM",
+    "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-    "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
-    "source": "CoinDesk",
-    "time": "12/19/2026, 12:42:28 AM",
-    "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+    "source": "CoinTelegraph",
+    "time": "12/21/2026, 11:08:20 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-    "summary": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights.",
-    "source": "CoinDesk",
-    "time": "12/18/2026, 8:09:13 PM",
-    "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+    "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+    "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
+    "source": "CoinTelegraph",
+    "time": "12/21/2026, 10:00:00 AM",
+    "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-    "summary": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also left the company.",
-    "source": "CoinDesk",
-    "time": "12/18/2026, 8:02:37 PM",
-    "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/21/2026, 7:00:00 AM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin’s year in summary: More pain, less gain",
-    "summary": "Your day-ahead look for Dec. 18, 2026",
-    "source": "CoinDesk",
-    "time": "12/18/2026, 1:22:40 PM",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+    "source": "CoinTelegraph",
+    "time": "12/21/2026, 4:52:03 AM",
+    "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-    "summary": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
-    "source": "CoinDesk",
-    "time": "12/18/2026, 11:37:46 AM",
-    "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+    "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+    "source": "CoinTelegraph",
+    "time": "12/21/2026, 2:32:03 AM",
+    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -72,59 +128,19 @@
     "category": "Markets"
   },
   {
-    "title": "How the fight against financial crime is helping criminals",
-    "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
-    "source": "CoinTelegraph",
-    "time": "12/20/2026, 3:00:00 PM",
-    "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+    "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+    "source": "Decrypt",
+    "time": "12/21/2026, 11:37:09 AM",
+    "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
     "category": "Markets"
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "12/20/2026, 1:15:00 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-    "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
-    "source": "CoinTelegraph",
-    "time": "12/20/2026, 12:53:00 PM",
-    "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
-    "source": "CoinTelegraph",
-    "time": "12/20/2026, 10:05:00 AM",
-    "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-    "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
-    "source": "CoinTelegraph",
-    "time": "12/20/2026, 8:43:00 AM",
-    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Binance restricts KuCoin transactions following EU sanctions",
-    "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-    "source": "CoinTelegraph",
-    "time": "12/18/2026, 11:05:48 PM",
-    "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-    "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-    "source": "CoinTelegraph",
-    "time": "12/18/2026, 10:31:21 PM",
-    "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+    "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+    "source": "Decrypt",
+    "time": "12/21/2026, 10:50:01 AM",
+    "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
     "category": "Markets"
   },
   {
@@ -176,19 +192,19 @@
     "category": "Markets"
   },
   {
-    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-    "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
-    "source": "Decrypt",
-    "time": "12/18/2026, 2:18:36 PM",
-    "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+    "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+    "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+    "source": "The Block",
+    "time": "12/21/2026, 9:26:17 AM",
+    "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
     "category": "Markets"
   },
   {
-    "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-    "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
-    "source": "Decrypt",
-    "time": "12/18/2026, 2:07:43 PM",
-    "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+    "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+    "summary": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
+    "source": "The Block",
+    "time": "12/21/2026, 7:59:40 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
     "category": "Markets"
   },
   {
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/19/2026, 10:47:34 PM",
     "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-    "category": "Markets"
-  },
-  {
-    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-    "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
-    "source": "The Block",
-    "time": "12/19/2026, 7:32:21 PM",
-    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-    "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-    "source": "The Block",
-    "time": "12/19/2026, 6:30:00 AM",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
     "category": "Markets"
   }
 ]
