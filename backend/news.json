@@ -1,5 +1,53 @@
 [
   {
+    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+    "summary": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 10:32:09 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+    "category": "Markets"
+  },
+  {
+    "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+    "summary": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 9:10:47 AM",
+    "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+    "category": "Markets"
+  },
+  {
+    "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+    "summary": "Bitmax, whose shares surged 420% in the first half of 2025, plans to convert its entire bitcoin holding into USDT to limit further losses alongside a deal that would change control of the company.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 8:55:26 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+    "category": "Markets"
+  },
+  {
+    "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+    "summary": "Industry leaders argue speculation is a permanent market fixture simply moving into more mature and sophisticated corners of the crypto market.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 7:27:57 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+    "category": "Markets"
+  },
+  {
+    "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+    "summary": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 6:28:05 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+    "summary": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 6:21:53 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+    "category": "Markets"
+  },
+  {
     "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
     "summary": "The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination.",
     "source": "CoinDesk",
@@ -16,115 +64,75 @@
     "category": "Markets"
   },
   {
-    "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-    "summary": "The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk.",
-    "source": "CoinDesk",
-    "time": "12/21/2026, 5:45:59 PM",
-    "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+    "title": "Eclipse announces wind-down 2 years after mainnet launch",
+    "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
+    "source": "CoinTelegraph",
+    "time": "12/22/2026, 11:53:12 AM",
+    "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-    "summary": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say could leave funds vulnerable.",
-    "source": "CoinDesk",
-    "time": "12/21/2026, 2:59:30 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+    "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+    "source": "CoinTelegraph",
+    "time": "12/22/2026, 11:14:15 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-    "summary": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once.",
-    "source": "CoinDesk",
-    "time": "12/21/2026, 1:49:28 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+    "source": "CoinTelegraph",
+    "time": "12/22/2026, 10:27:56 AM",
+    "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
-    "summary": "Crypto’s days of token launches and hype-driven trading may be winding down as biggest industry participants pivot toward real-world financial products.",
-    "source": "CoinDesk",
-    "time": "12/21/2026, 1:02:08 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
-    "category": "Markets"
-  },
-  {
-    "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-    "summary": "Following a dramatic run higher in recent days, Anthropic fell sharply on Monday upon its official inclusion in the Nasdaq-100.",
-    "source": "CoinDesk",
-    "time": "12/21/2026, 11:02:30 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-    "summary": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence.",
-    "source": "CoinDesk",
-    "time": "12/21/2026, 10:18:10 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+    "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+    "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+    "source": "CoinTelegraph",
+    "time": "12/22/2026, 8:55:40 AM",
+    "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/21/2026, 11:20:25 PM",
+    "time": "12/22/2026, 7:00:00 AM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "US Congress passes bill to ban prediction market bets on war, death",
-    "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
+    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+    "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
     "source": "CoinTelegraph",
-    "time": "12/21/2026, 10:40:33 PM",
-    "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/22/2026, 4:36:21 AM",
+    "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-    "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
+    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
     "source": "CoinTelegraph",
-    "time": "12/21/2026, 10:00:29 PM",
-    "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/22/2026, 1:25:54 AM",
+    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-    "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+    "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
     "source": "CoinTelegraph",
-    "time": "12/21/2026, 9:38:35 PM",
-    "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/22/2026, 12:56:36 AM",
+    "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-    "source": "CoinTelegraph",
-    "time": "12/21/2026, 8:25:26 PM",
-    "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-    "source": "CoinTelegraph",
-    "time": "12/21/2026, 7:26:41 PM",
-    "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-    "source": "CoinTelegraph",
-    "time": "12/21/2026, 6:42:56 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-    "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
-    "source": "CoinTelegraph",
-    "time": "12/21/2026, 5:48:15 PM",
-    "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+    "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+    "source": "Decrypt",
+    "time": "12/22/2026, 11:05:07 AM",
+    "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
     "category": "Markets"
   },
   {
@@ -184,11 +192,19 @@
     "category": "Markets"
   },
   {
-    "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
-    "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
-    "source": "Decrypt",
-    "time": "12/21/2026, 10:50:01 AM",
-    "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+    "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+    "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
+    "source": "The Block",
+    "time": "12/22/2026, 8:43:19 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+    "category": "Markets"
+  },
+  {
+    "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+    "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+    "source": "The Block",
+    "time": "12/22/2026, 5:45:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
     "category": "Markets"
   },
   {
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/21/2026, 3:40:32 PM",
     "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-    "category": "Markets"
-  },
-  {
-    "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-    "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
-    "source": "The Block",
-    "time": "12/21/2026, 3:00:00 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
-    "category": "Markets"
-  },
-  {
-    "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-    "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
-    "source": "The Block",
-    "time": "12/21/2026, 2:01:10 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
     "category": "Markets"
   }
 ]
