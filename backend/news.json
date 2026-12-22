@@ -1,5 +1,61 @@
 [
   {
+    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+    "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 11:04:29 PM",
+    "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+    "category": "Markets"
+  },
+  {
+    "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+    "summary": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 5:39:20 PM",
+    "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+    "category": "Markets"
+  },
+  {
+    "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+    "summary": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 5:28:39 PM",
+    "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+    "category": "Markets"
+  },
+  {
+    "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+    "summary": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 2:42:49 PM",
+    "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+    "category": "Markets"
+  },
+  {
+    "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
+    "summary": "After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 1:58:36 PM",
+    "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+    "category": "Markets"
+  },
+  {
+    "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+    "summary": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 1:23:21 PM",
+    "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+    "category": "Markets"
+  },
+  {
+    "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+    "summary": "The payout follows Galaxy's decision to pull out of a $1.2 billion acquisition in 2022 as crypto markets crumbled.",
+    "source": "CoinDesk",
+    "time": "12/22/2026, 12:55:12 PM",
+    "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+    "category": "Markets"
+  },
+  {
     "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
     "summary": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins.",
     "source": "CoinDesk",
@@ -8,123 +64,115 @@
     "category": "Markets"
   },
   {
-    "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-    "summary": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 9:10:47 AM",
-    "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-    "category": "Markets"
-  },
-  {
-    "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-    "summary": "Bitmax, whose shares surged 420% in the first half of 2025, plans to convert its entire bitcoin holding into USDT to limit further losses alongside a deal that would change control of the company.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 8:55:26 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
-    "category": "Markets"
-  },
-  {
-    "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
-    "summary": "Industry leaders argue speculation is a permanent market fixture simply moving into more mature and sophisticated corners of the crypto market.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 7:27:57 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
-    "category": "Markets"
-  },
-  {
-    "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-    "summary": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 6:28:05 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-    "summary": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 6:21:53 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-    "category": "Markets"
-  },
-  {
-    "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-    "summary": "The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination.",
-    "source": "CoinDesk",
-    "time": "12/21/2026, 9:52:58 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-    "category": "Markets"
-  },
-  {
-    "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-    "summary": "The SEC's overhaul could make it easier for onchain markets to compete with traditional platforms.",
-    "source": "CoinDesk",
-    "time": "12/21/2026, 9:34:32 PM",
-    "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-    "category": "Markets"
-  },
-  {
-    "title": "Eclipse announces wind-down 2 years after mainnet launch",
-    "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 11:53:12 AM",
-    "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 11:14:15 AM",
-    "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 10:27:56 AM",
-    "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-    "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 8:55:40 AM",
-    "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/22/2026, 7:00:00 AM",
+    "time": "12/22/2026, 11:41:22 PM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-    "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+    "title": "Gemini expands prediction market business as crypto trading slows",
+    "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
     "source": "CoinTelegraph",
-    "time": "12/22/2026, 4:36:21 AM",
-    "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/22/2026, 9:29:20 PM",
+    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+    "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
     "source": "CoinTelegraph",
-    "time": "12/22/2026, 1:25:54 AM",
-    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/22/2026, 8:45:13 PM",
+    "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-    "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+    "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+    "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
     "source": "CoinTelegraph",
-    "time": "12/22/2026, 12:56:36 AM",
-    "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/22/2026, 8:22:24 PM",
+    "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+    "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+    "source": "CoinTelegraph",
+    "time": "12/22/2026, 8:09:44 PM",
+    "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+    "source": "CoinTelegraph",
+    "time": "12/22/2026, 6:15:35 PM",
+    "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+    "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
+    "source": "CoinTelegraph",
+    "time": "12/22/2026, 3:04:58 PM",
+    "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+    "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
+    "source": "CoinTelegraph",
+    "time": "12/22/2026, 2:32:19 PM",
+    "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Five of the Best-Performing Crypto Stocks of 2026",
+    "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+    "source": "Decrypt",
+    "time": "12/22/2026, 8:01:02 PM",
+    "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+    "category": "Markets"
+  },
+  {
+    "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+    "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
+    "source": "Decrypt",
+    "time": "12/22/2026, 6:01:03 PM",
+    "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+    "category": "Markets"
+  },
+  {
+    "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+    "summary": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+    "source": "Decrypt",
+    "time": "12/22/2026, 5:01:02 PM",
+    "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+    "category": "Markets"
+  },
+  {
+    "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+    "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+    "source": "Decrypt",
+    "time": "12/22/2026, 4:18:13 PM",
+    "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+    "category": "Markets"
+  },
+  {
+    "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+    "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+    "source": "Decrypt",
+    "time": "12/22/2026, 2:06:49 PM",
+    "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+    "category": "Markets"
+  },
+  {
+    "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+    "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+    "source": "Decrypt",
+    "time": "12/22/2026, 1:56:57 PM",
+    "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
     "category": "Markets"
   },
   {
@@ -144,51 +192,27 @@
     "category": "Markets"
   },
   {
-    "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-    "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
-    "source": "Decrypt",
-    "time": "12/21/2026, 6:01:03 PM",
-    "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+    "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+    "summary": "Zcash rallied",
+    "source": "The Block",
+    "time": "12/22/2026, 10:25:07 PM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
     "category": "Markets"
   },
   {
-    "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-    "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-    "source": "Decrypt",
-    "time": "12/21/2026, 3:28:41 PM",
-    "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+    "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+    "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
+    "source": "The Block",
+    "time": "12/22/2026, 5:23:32 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
     "category": "Markets"
   },
   {
-    "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-    "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-    "source": "Decrypt",
-    "time": "12/21/2026, 2:35:36 PM",
-    "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-    "category": "Markets"
-  },
-  {
-    "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-    "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
-    "source": "Decrypt",
-    "time": "12/21/2026, 2:27:48 PM",
-    "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-    "category": "Markets"
-  },
-  {
-    "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-    "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
-    "source": "Decrypt",
-    "time": "12/21/2026, 1:48:18 PM",
-    "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-    "category": "Markets"
-  },
-  {
-    "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-    "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
-    "source": "Decrypt",
-    "time": "12/21/2026, 11:37:09 AM",
-    "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+    "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+    "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
+    "source": "The Block",
+    "time": "12/22/2026, 4:07:29 PM",
+    "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
     "category": "Markets"
   },
   {
@@ -229,30 +253,6 @@
     "source": "The Block",
     "time": "12/21/2026, 6:05:02 PM",
     "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-    "category": "Markets"
-  },
-  {
-    "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-    "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
-    "source": "The Block",
-    "time": "12/21/2026, 5:30:54 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-    "category": "Markets"
-  },
-  {
-    "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-    "summary": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 billion at an average price of $75,340. The company also sold […]",
-    "source": "The Block",
-    "time": "12/21/2026, 4:57:35 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-    "category": "Markets"
-  },
-  {
-    "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-    "summary": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.",
-    "source": "The Block",
-    "time": "12/21/2026, 3:40:32 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
     "category": "Markets"
   }
 ]
