@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 00:06:55",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: Bitcoin price tags $50K as developers pledge Janua"
-  },
-  {
     "timestamp": "2026-12-06 00:07:43",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin price tags $50K as developers pledge Janua"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-23 00:00:21",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Bitcoin holds near $45K as chip stocks fall, inves"
+  },
+  {
+    "timestamp": "2026-12-23 00:00:26",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
