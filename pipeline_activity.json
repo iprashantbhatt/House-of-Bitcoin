@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07 00:08:38",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: Bitcoin just touched the price level to go long ag"
-  },
-  {
     "timestamp": "2026-12-07 00:09:22",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin just touched the price level to go long ag"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-24 00:00:14",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Bitcoin trades near $47K as US inflation fuels rat"
+  },
+  {
+    "timestamp": "2026-12-24 00:00:25",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
