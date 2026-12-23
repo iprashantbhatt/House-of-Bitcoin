@@ -1,5 +1,29 @@
 [
   {
+    "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+    "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.",
+    "source": "CoinDesk",
+    "time": "12/23/2026, 7:43:02 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+    "category": "Markets"
+  },
+  {
+    "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+    "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography.",
+    "source": "CoinDesk",
+    "time": "12/23/2026, 7:02:31 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+    "category": "Markets"
+  },
+  {
+    "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+    "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.",
+    "source": "CoinDesk",
+    "time": "12/23/2026, 6:21:39 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+    "category": "Markets"
+  },
+  {
     "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
     "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
     "source": "CoinDesk",
@@ -40,35 +64,59 @@
     "category": "Markets"
   },
   {
-    "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-    "summary": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 1:23:21 PM",
-    "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+    "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+    "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
+    "source": "CoinTelegraph",
+    "time": "12/23/2026, 11:44:56 AM",
+    "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
-    "summary": "The payout follows Galaxy's decision to pull out of a $1.2 billion acquisition in 2022 as crypto markets crumbled.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 12:55:12 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+    "source": "CoinTelegraph",
+    "time": "12/23/2026, 10:38:14 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-    "summary": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 10:32:09 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+    "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+    "source": "CoinTelegraph",
+    "time": "12/23/2026, 10:00:17 AM",
+    "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/22/2026, 11:41:22 PM",
+    "time": "12/23/2026, 6:57:22 AM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Governments take services offline as AI hackers threaten Christmas",
+    "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+    "source": "CoinTelegraph",
+    "time": "12/23/2026, 5:07:23 AM",
+    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+    "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+    "source": "CoinTelegraph",
+    "time": "12/23/2026, 1:55:18 AM",
+    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
+    "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
+    "source": "CoinTelegraph",
+    "time": "12/23/2026, 12:02:28 AM",
+    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -80,51 +128,11 @@
     "category": "Markets"
   },
   {
-    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-    "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 8:45:13 PM",
-    "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-    "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 8:22:24 PM",
-    "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-    "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 8:09:44 PM",
-    "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 6:15:35 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-    "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 3:04:58 PM",
-    "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-    "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
-    "source": "CoinTelegraph",
-    "time": "12/22/2026, 2:32:19 PM",
-    "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+    "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+    "source": "Decrypt",
+    "time": "12/23/2026, 11:43:50 AM",
+    "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
     "category": "Markets"
   },
   {
@@ -184,11 +192,19 @@
     "category": "Markets"
   },
   {
-    "title": "Top 10 Best-Performing Crypto Assets of 2026",
-    "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-    "source": "Decrypt",
-    "time": "12/21/2026, 8:01:03 PM",
-    "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+    "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+    "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
+    "source": "The Block",
+    "time": "12/23/2026, 8:31:47 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+    "category": "Markets"
+  },
+  {
+    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+    "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+    "source": "The Block",
+    "time": "12/23/2026, 7:00:00 AM",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
     "category": "Markets"
   },
   {
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/21/2026, 10:46:39 PM",
     "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-    "category": "Markets"
-  },
-  {
-    "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
-    "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
-    "source": "The Block",
-    "time": "12/21/2026, 9:33:31 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
-    "category": "Markets"
-  },
-  {
-    "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-    "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
-    "source": "The Block",
-    "time": "12/21/2026, 6:05:02 PM",
-    "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
     "category": "Markets"
   }
 ]
