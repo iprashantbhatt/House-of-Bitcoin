@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 00:00:19",
-    "step": "SITE-UPDATE",
-    "details": "Updated HOB portal: Bitcoin treasury firms split on strategy amid mark"
-  },
-  {
     "timestamp": "2026-12-08 00:00:43",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-24 00:07:07",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin trades near $47K as US inflation fuels rat"
+  },
+  {
+    "timestamp": "2026-12-24 00:07:10",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: Bitcoin trades near $47K as US inflation fuels rat"
   }
 ]
