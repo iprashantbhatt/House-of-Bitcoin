@@ -1,5 +1,13 @@
 [
   {
+    "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
+    "summary": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+    "source": "CoinDesk",
+    "time": "12/24/2026, 2:17:43 PM",
+    "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+    "category": "Markets"
+  },
+  {
     "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
     "summary": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
     "source": "CoinDesk",
@@ -56,11 +64,51 @@
     "category": "Markets"
   },
   {
-    "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-    "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.",
-    "source": "CoinDesk",
-    "time": "12/23/2026, 7:43:02 AM",
-    "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+    "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+    "source": "CoinTelegraph",
+    "time": "12/24/2026, 7:00:00 PM",
+    "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+    "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+    "source": "CoinTelegraph",
+    "time": "12/24/2026, 6:31:54 PM",
+    "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+    "source": "CoinTelegraph",
+    "time": "12/24/2026, 5:26:00 PM",
+    "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/24/2026, 2:25:01 PM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+    "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+    "source": "CoinTelegraph",
+    "time": "12/24/2026, 1:24:16 PM",
+    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "US Treasury finalizes rules for state oversight of stablecoins",
+    "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+    "source": "CoinTelegraph",
+    "time": "12/24/2026, 11:56:22 AM",
+    "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -72,14 +120,6 @@
     "category": "Markets"
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "12/24/2026, 7:00:00 AM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
     "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
     "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
     "source": "CoinTelegraph",
@@ -88,43 +128,27 @@
     "category": "Markets"
   },
   {
-    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-    "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
-    "source": "CoinTelegraph",
-    "time": "12/24/2026, 3:53:07 AM",
-    "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "The Best AI Large Language Models of 2026",
+    "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
+    "source": "Decrypt",
+    "time": "12/24/2026, 7:01:03 PM",
+    "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
     "category": "Markets"
   },
   {
-    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-    "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-    "source": "CoinTelegraph",
-    "time": "12/24/2026, 2:28:26 AM",
-    "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+    "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+    "source": "Decrypt",
+    "time": "12/24/2026, 5:01:02 PM",
+    "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
     "category": "Markets"
   },
   {
-    "title": "5 unsettling ways AI could change privacy forever",
-    "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
-    "source": "CoinTelegraph",
-    "time": "12/24/2026, 1:20:48 AM",
-    "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-    "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-    "source": "CoinTelegraph",
-    "time": "12/23/2026, 8:00:13 PM",
-    "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-    "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-    "source": "CoinTelegraph",
-    "time": "12/23/2026, 7:08:28 PM",
-    "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+    "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+    "source": "Decrypt",
+    "time": "12/24/2026, 3:01:03 PM",
+    "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
     "category": "Markets"
   },
   {
@@ -168,27 +192,35 @@
     "category": "Markets"
   },
   {
-    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-    "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
-    "source": "Decrypt",
-    "time": "12/23/2026, 12:38:12 PM",
-    "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+    "title": "The year in data: 5 charts that show how crypto changed in 2026",
+    "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+    "source": "The Block",
+    "time": "12/24/2026, 9:01:02 PM",
+    "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
     "category": "Markets"
   },
   {
-    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-    "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-    "source": "Decrypt",
-    "time": "12/23/2026, 11:43:50 AM",
-    "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+    "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+    "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+    "source": "The Block",
+    "time": "12/24/2026, 6:01:02 PM",
+    "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
     "category": "Markets"
   },
   {
-    "title": "Five of the Best-Performing Crypto Stocks of 2026",
-    "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-    "source": "Decrypt",
-    "time": "12/22/2026, 8:01:02 PM",
-    "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+    "title": "One Token Is a Third of Tokenized Commodities",
+    "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have […]",
+    "source": "The Block",
+    "time": "12/24/2026, 6:00:00 PM",
+    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+    "category": "Markets"
+  },
+  {
+    "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+    "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+    "source": "The Block",
+    "time": "12/24/2026, 3:01:02 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
     "category": "Markets"
   },
   {
@@ -221,38 +253,6 @@
     "source": "The Block",
     "time": "12/23/2026, 8:31:02 PM",
     "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin’s Attention Vacuum",
-    "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused on a single product. Combos, the prediction market equivalent of sports betting parlays, have emerged […]",
-    "source": "The Block",
-    "time": "12/23/2026, 6:27:00 PM",
-    "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-    "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
-    "source": "The Block",
-    "time": "12/23/2026, 3:55:49 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-    "category": "Markets"
-  },
-  {
-    "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-    "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-    "source": "The Block",
-    "time": "12/23/2026, 8:31:47 AM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-    "category": "Markets"
-  },
-  {
-    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-    "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-    "source": "The Block",
-    "time": "12/23/2026, 7:00:00 AM",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
     "category": "Markets"
   }
 ]
