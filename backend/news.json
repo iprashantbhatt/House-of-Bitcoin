@@ -1,5 +1,37 @@
 [
   {
+    "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+    "summary": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
+    "source": "CoinDesk",
+    "time": "12/24/2026, 8:41:12 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+    "category": "Markets"
+  },
+  {
+    "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+    "summary": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.",
+    "source": "CoinDesk",
+    "time": "12/24/2026, 7:12:18 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+    "category": "Markets"
+  },
+  {
+    "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+    "summary": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.",
+    "source": "CoinDesk",
+    "time": "12/24/2026, 6:59:43 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+    "category": "Markets"
+  },
+  {
+    "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+    "summary": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens.",
+    "source": "CoinDesk",
+    "time": "12/24/2026, 6:28:15 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+    "category": "Markets"
+  },
+  {
     "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
     "summary": "Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027.",
     "source": "CoinDesk",
@@ -32,35 +64,19 @@
     "category": "Markets"
   },
   {
-    "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-    "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography.",
-    "source": "CoinDesk",
-    "time": "12/23/2026, 7:02:31 AM",
-    "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+    "source": "CoinTelegraph",
+    "time": "12/24/2026, 10:08:08 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-    "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.",
-    "source": "CoinDesk",
-    "time": "12/23/2026, 6:21:39 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-    "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 11:04:29 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-    "category": "Markets"
-  },
-  {
-    "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-    "summary": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets.",
-    "source": "CoinDesk",
-    "time": "12/22/2026, 5:39:20 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/24/2026, 7:00:00 AM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -109,22 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/23/2026, 7:08:28 PM",
     "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-    "source": "CoinTelegraph",
-    "time": "12/23/2026, 6:40:18 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-    "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-    "source": "CoinTelegraph",
-    "time": "12/23/2026, 6:14:51 PM",
-    "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,14 @@
     "category": "Markets"
   },
   {
+    "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+    "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
+    "source": "The Block",
+    "time": "12/24/2026, 9:25:11 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+    "category": "Markets"
+  },
+  {
     "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
     "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
     "source": "The Block",
@@ -245,14 +253,6 @@
     "source": "The Block",
     "time": "12/23/2026, 7:00:00 AM",
     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-    "category": "Markets"
-  },
-  {
-    "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-    "summary": "Zcash rallied",
-    "source": "The Block",
-    "time": "12/22/2026, 10:25:07 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
     "category": "Markets"
   }
 ]
