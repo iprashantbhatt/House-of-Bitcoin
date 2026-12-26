@@ -1,5 +1,21 @@
 [
   {
+    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+    "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price.",
+    "source": "CoinDesk",
+    "time": "12/26/2026, 6:30:00 PM",
+    "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+    "category": "Markets"
+  },
+  {
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it.",
+    "source": "CoinDesk",
+    "time": "12/26/2026, 1:30:00 PM",
+    "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "category": "Markets"
+  },
+  {
     "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
     "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido.",
     "source": "CoinDesk",
@@ -48,19 +64,19 @@
     "category": "Markets"
   },
   {
-    "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-    "summary": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year.",
-    "source": "CoinDesk",
-    "time": "12/25/2026, 12:30:00 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+    "source": "CoinTelegraph",
+    "time": "12/26/2026, 7:00:00 PM",
+    "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-    "summary": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity.",
-    "source": "CoinDesk",
-    "time": "12/25/2026, 10:37:58 AM",
-    "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+    "source": "CoinTelegraph",
+    "time": "12/26/2026, 1:00:00 PM",
+    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -112,19 +128,19 @@
     "category": "Markets"
   },
   {
-    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-    "source": "CoinTelegraph",
-    "time": "12/25/2026, 9:44:07 AM",
-    "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+    "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+    "source": "Decrypt",
+    "time": "12/26/2026, 6:01:03 PM",
+    "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
     "category": "Markets"
   },
   {
-    "title": "6 of the biggest crypto security questions this year",
-    "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
-    "source": "CoinTelegraph",
-    "time": "12/25/2026, 2:49:00 AM",
-    "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Every AI Tool You Need in 2027",
+    "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+    "source": "Decrypt",
+    "time": "12/26/2026, 4:01:03 PM",
+    "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
     "category": "Markets"
   },
   {
@@ -176,19 +192,27 @@
     "category": "Markets"
   },
   {
-    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-    "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-    "source": "Decrypt",
-    "time": "12/23/2026, 10:01:03 PM",
-    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+    "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+    "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+    "source": "The Block",
+    "time": "12/26/2026, 10:23:08 PM",
+    "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
     "category": "Markets"
   },
   {
-    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-    "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-    "source": "Decrypt",
-    "time": "12/23/2026, 9:01:02 PM",
-    "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+    "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+    "source": "The Block",
+    "time": "12/26/2026, 8:09:56 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "category": "Markets"
+  },
+  {
+    "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+    "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+    "source": "The Block",
+    "time": "12/26/2026, 7:12:39 PM",
+    "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
     "category": "Markets"
   },
   {
@@ -229,30 +253,6 @@
     "source": "The Block",
     "time": "12/24/2026, 6:01:02 PM",
     "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-    "category": "Markets"
-  },
-  {
-    "title": "One Token Is a Third of Tokenized Commodities",
-    "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have […]",
-    "source": "The Block",
-    "time": "12/24/2026, 6:00:00 PM",
-    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-    "category": "Markets"
-  },
-  {
-    "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-    "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
-    "source": "The Block",
-    "time": "12/24/2026, 3:01:02 PM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-    "category": "Markets"
-  },
-  {
-    "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-    "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
-    "source": "The Block",
-    "time": "12/24/2026, 9:25:11 AM",
-    "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
     "category": "Markets"
   }
 ]
