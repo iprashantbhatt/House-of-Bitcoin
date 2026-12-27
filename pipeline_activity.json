@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-11 00:06:31",
-    "step": "VIDEO-RENDER",
-    "details": "Rendered short: hob_final_2026-12-11_00-00-20.mp4"
-  },
-  {
     "timestamp": "2026-12-11 00:06:37",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin sinks to $47K as US inflation data, Fed ou"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-27 12:00:22",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
+  },
+  {
+    "timestamp": "2026-12-28 00:00:23",
+    "step": "SITE-UPDATE",
+    "details": "Updated HOB portal: The West is building walls. Build your plan B firs"
   }
 ]
