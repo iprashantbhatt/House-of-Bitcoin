@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 00:00:20",
-    "step": "SITE-UPDATE",
-    "details": "Updated HOB portal: Bitcoin eyes $45K as oil tumbles, tech stocks rebo"
-  },
-  {
     "timestamp": "2026-12-12 00:01:13",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-28 00:07:23",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: The West is building walls. Build your plan B firs"
+  },
+  {
+    "timestamp": "2026-12-28 00:07:25",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: The West is building walls. Build your plan B firs"
   }
 ]
