@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 00:10:54",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: Bitcoin eyes $45K as oil tumbles, tech stocks rebo"
-  },
-  {
     "timestamp": "2026-12-12 00:11:44",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin eyes $45K as oil tumbles, tech stocks rebo"
@@ -498,5 +493,10 @@
     "timestamp": "2026-12-29 00:00:12",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Gold faces worst year since 2013, Bitcoin braces f"
+  },
+  {
+    "timestamp": "2026-12-29 00:00:24",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
