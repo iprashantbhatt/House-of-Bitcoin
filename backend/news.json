@@ -1,5 +1,61 @@
 [
   {
+    "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+    "summary": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.",
+    "source": "CoinDesk",
+    "time": "12/28/2026, 11:20:49 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+    "category": "Markets"
+  },
+  {
+    "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+    "summary": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.",
+    "source": "CoinDesk",
+    "time": "12/28/2026, 9:35:30 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+    "category": "Markets"
+  },
+  {
+    "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+    "summary": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.",
+    "source": "CoinDesk",
+    "time": "12/28/2026, 8:54:30 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+    "category": "Markets"
+  },
+  {
+    "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+    "summary": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight.",
+    "source": "CoinDesk",
+    "time": "12/28/2026, 8:07:51 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+    "category": "Markets"
+  },
+  {
+    "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+    "summary": "Years of big XRP rallies have all run into the same old wall on the annual price chart.",
+    "source": "CoinDesk",
+    "time": "12/28/2026, 6:31:28 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+    "summary": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban.",
+    "source": "CoinDesk",
+    "time": "12/28/2026, 6:08:50 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+    "summary": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%.",
+    "source": "CoinDesk",
+    "time": "12/28/2026, 5:04:25 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+    "category": "Markets"
+  },
+  {
     "title": "How to talk to journalists: State of Crypto ",
     "summary": "Happy holidays! Let's do some media training.",
     "source": "CoinDesk",
@@ -8,59 +64,59 @@
     "category": "Markets"
   },
   {
-    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-    "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price.",
-    "source": "CoinDesk",
-    "time": "12/26/2026, 6:30:00 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+    "source": "CoinTelegraph",
+    "time": "12/28/2026, 11:36:35 AM",
+    "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-    "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it.",
-    "source": "CoinDesk",
-    "time": "12/26/2026, 1:30:00 PM",
-    "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+    "summary": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+    "source": "CoinTelegraph",
+    "time": "12/28/2026, 11:02:14 AM",
+    "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-    "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido.",
-    "source": "CoinDesk",
-    "time": "12/26/2026, 3:00:00 AM",
-    "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+    "title": "China warns of crypto mining malware targeting AI developers",
+    "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
+    "source": "CoinTelegraph",
+    "time": "12/28/2026, 9:33:45 AM",
+    "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-    "summary": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.",
-    "source": "CoinDesk",
-    "time": "12/25/2026, 6:00:00 PM",
-    "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/28/2026, 7:00:00 AM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-    "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
-    "source": "CoinDesk",
-    "time": "12/25/2026, 4:00:00 PM",
-    "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+    "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+    "source": "CoinTelegraph",
+    "time": "12/28/2026, 5:50:19 AM",
+    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-    "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
-    "source": "CoinDesk",
-    "time": "12/25/2026, 3:24:30 PM",
-    "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+    "source": "CoinTelegraph",
+    "time": "12/28/2026, 4:28:24 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-    "summary": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
-    "source": "CoinDesk",
-    "time": "12/25/2026, 2:00:00 PM",
-    "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+    "source": "CoinTelegraph",
+    "time": "12/28/2026, 2:41:23 AM",
+    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -69,62 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/27/2026, 7:00:00 PM",
     "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "The West is building walls. Build your plan B first",
-    "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-    "source": "CoinTelegraph",
-    "time": "12/27/2026, 3:00:00 PM",
-    "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-    "source": "CoinTelegraph",
-    "time": "12/27/2026, 1:00:00 PM",
-    "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-    "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-    "source": "CoinTelegraph",
-    "time": "12/26/2026, 7:00:00 PM",
-    "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-    "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
-    "source": "CoinTelegraph",
-    "time": "12/26/2026, 1:00:00 PM",
-    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-    "source": "CoinTelegraph",
-    "time": "12/25/2026, 10:50:46 PM",
-    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-    "source": "CoinTelegraph",
-    "time": "12/25/2026, 7:00:00 PM",
-    "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-    "source": "CoinTelegraph",
-    "time": "12/25/2026, 5:04:58 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,38 @@
     "category": "Markets"
   },
   {
+    "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+    "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+    "source": "The Block",
+    "time": "12/28/2026, 10:51:23 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+    "category": "Markets"
+  },
+  {
+    "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+    "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+    "source": "The Block",
+    "time": "12/28/2026, 10:45:58 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+    "category": "Markets"
+  },
+  {
+    "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+    "summary": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.",
+    "source": "The Block",
+    "time": "12/28/2026, 8:01:42 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+    "category": "Markets"
+  },
+  {
+    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+    "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+    "source": "The Block",
+    "time": "12/28/2026, 3:09:09 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+    "category": "Markets"
+  },
+  {
     "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
     "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
     "source": "The Block",
@@ -221,38 +253,6 @@
     "source": "The Block",
     "time": "12/26/2026, 8:09:56 PM",
     "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-    "category": "Markets"
-  },
-  {
-    "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-    "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
-    "source": "The Block",
-    "time": "12/26/2026, 7:12:39 PM",
-    "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-    "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
-    "source": "The Block",
-    "time": "12/25/2026, 8:01:02 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
-    "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
-    "source": "The Block",
-    "time": "12/25/2026, 4:01:03 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
-    "category": "Markets"
-  },
-  {
-    "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-    "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
-    "source": "The Block",
-    "time": "12/25/2026, 3:01:02 AM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
     "category": "Markets"
   }
 ]
