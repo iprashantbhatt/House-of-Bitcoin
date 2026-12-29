@@ -1,5 +1,37 @@
 [
   {
+    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+    "summary": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor.",
+    "source": "CoinDesk",
+    "time": "12/29/2026, 8:05:23 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+    "category": "Markets"
+  },
+  {
+    "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+    "summary": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001.",
+    "source": "CoinDesk",
+    "time": "12/29/2026, 7:55:28 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+    "category": "Markets"
+  },
+  {
+    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+    "summary": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%.",
+    "source": "CoinDesk",
+    "time": "12/29/2026, 6:10:02 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "summary": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
+    "source": "CoinDesk",
+    "time": "12/29/2026, 5:52:00 AM",
+    "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "category": "Markets"
+  },
+  {
     "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
     "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said.",
     "source": "CoinDesk",
@@ -32,35 +64,43 @@
     "category": "Markets"
   },
   {
-    "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-    "summary": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight.",
-    "source": "CoinDesk",
-    "time": "12/28/2026, 8:07:51 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+    "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+    "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 11:35:56 AM",
+    "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-    "summary": "Years of big XRP rallies have all run into the same old wall on the annual price chart.",
-    "source": "CoinDesk",
-    "time": "12/28/2026, 6:31:28 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+    "title": "Lido plans January governance vote for post-quantum staking transition",
+    "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 10:42:18 AM",
+    "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-    "summary": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban.",
-    "source": "CoinDesk",
-    "time": "12/28/2026, 6:08:50 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 9:29:09 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-    "summary": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%.",
-    "source": "CoinDesk",
-    "time": "12/28/2026, 5:04:25 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+    "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 5:57:30 AM",
+    "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 1:20:45 AM",
+    "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -85,46 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/28/2026, 9:56:12 PM",
     "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-    "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-    "source": "CoinTelegraph",
-    "time": "12/28/2026, 8:40:06 PM",
-    "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-    "source": "CoinTelegraph",
-    "time": "12/28/2026, 8:17:10 PM",
-    "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-    "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
-    "source": "CoinTelegraph",
-    "time": "12/28/2026, 5:43:29 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-    "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
-    "source": "CoinTelegraph",
-    "time": "12/28/2026, 3:17:03 PM",
-    "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Vietnam grants first crypto exchange license to SCEX",
-    "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
-    "source": "CoinTelegraph",
-    "time": "12/28/2026, 2:48:41 PM",
-    "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,30 @@
     "category": "Markets"
   },
   {
+    "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+    "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+    "source": "The Block",
+    "time": "12/29/2026, 10:17:57 AM",
+    "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+    "category": "Markets"
+  },
+  {
+    "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+    "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
+    "source": "The Block",
+    "time": "12/29/2026, 9:12:31 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+    "category": "Markets"
+  },
+  {
+    "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+    "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+    "source": "The Block",
+    "time": "12/29/2026, 5:36:52 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+    "category": "Markets"
+  },
+  {
     "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
     "summary": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
     "source": "The Block",
@@ -229,30 +253,6 @@
     "source": "The Block",
     "time": "12/28/2026, 8:01:42 AM",
     "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-    "category": "Markets"
-  },
-  {
-    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-    "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
-    "source": "The Block",
-    "time": "12/28/2026, 3:09:09 AM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-    "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
-    "source": "The Block",
-    "time": "12/27/2026, 10:20:35 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-    "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
-    "source": "The Block",
-    "time": "12/27/2026, 7:59:19 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
     "category": "Markets"
   }
 ]
