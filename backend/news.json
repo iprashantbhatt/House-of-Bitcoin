@@ -1,5 +1,37 @@
 [
   {
+    "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+    "summary": "A Wall Street group whose members include Cboe and Citadel Securities won a preliminary injunction after Kalshi recorded $10.75 billion in trading volume in November.",
+    "source": "CoinDesk",
+    "time": "12/29/2026, 8:11:41 PM",
+    "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+    "category": "Markets"
+  },
+  {
+    "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+    "summary": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster.",
+    "source": "CoinDesk",
+    "time": "12/29/2026, 4:36:05 PM",
+    "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+    "category": "Markets"
+  },
+  {
+    "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+    "summary": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
+    "source": "CoinDesk",
+    "time": "12/29/2026, 1:58:52 PM",
+    "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+    "category": "Markets"
+  },
+  {
+    "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+    "summary": "The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound.",
+    "source": "CoinDesk",
+    "time": "12/29/2026, 12:15:28 PM",
+    "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+    "category": "Markets"
+  },
+  {
     "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
     "summary": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor.",
     "source": "CoinDesk",
@@ -32,163 +64,147 @@
     "category": "Markets"
   },
   {
-    "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-    "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said.",
-    "source": "CoinDesk",
-    "time": "12/28/2026, 9:34:24 PM",
-    "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-    "category": "Markets"
-  },
-  {
-    "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-    "summary": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.",
-    "source": "CoinDesk",
-    "time": "12/28/2026, 11:20:49 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-    "category": "Markets"
-  },
-  {
-    "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-    "summary": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.",
-    "source": "CoinDesk",
-    "time": "12/28/2026, 9:35:30 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-    "category": "Markets"
-  },
-  {
-    "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-    "summary": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.",
-    "source": "CoinDesk",
-    "time": "12/28/2026, 8:54:30 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-    "category": "Markets"
-  },
-  {
-    "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-    "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 11:35:56 AM",
-    "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Lido plans January governance vote for post-quantum staking transition",
-    "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 10:42:18 AM",
-    "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 9:29:09 AM",
-    "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-    "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 5:57:30 AM",
-    "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 1:20:45 AM",
-    "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/28/2026, 10:59:07 PM",
+    "time": "12/29/2026, 11:19:46 PM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-    "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
+    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+    "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
     "source": "CoinTelegraph",
-    "time": "12/28/2026, 10:14:45 PM",
-    "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/29/2026, 11:12:43 PM",
+    "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+    "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+    "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
     "source": "CoinTelegraph",
-    "time": "12/28/2026, 9:56:12 PM",
-    "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "time": "12/29/2026, 11:09:54 PM",
+    "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-    "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
-    "source": "Decrypt",
-    "time": "12/28/2026, 11:12:01 PM",
-    "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+    "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 10:59:45 PM",
+    "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-    "summary": "China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and modifies a model like DeepSeek’s V4 Pro.",
-    "source": "Decrypt",
-    "time": "12/28/2026, 9:29:52 PM",
-    "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+    "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 10:25:13 PM",
+    "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-    "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
-    "source": "Decrypt",
-    "time": "12/28/2026, 7:56:30 PM",
-    "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+    "title": "Ethereum to pause attester slashing amid AI security concerns",
+    "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 9:35:54 PM",
+    "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-    "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
-    "source": "Decrypt",
-    "time": "12/28/2026, 6:50:47 PM",
-    "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+    "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 8:07:10 PM",
+    "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-    "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
-    "source": "Decrypt",
-    "time": "12/28/2026, 5:58:01 PM",
-    "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+    "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+    "source": "CoinTelegraph",
+    "time": "12/29/2026, 6:41:49 PM",
+    "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-    "summary": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves.",
+    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+    "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
     "source": "Decrypt",
-    "time": "12/28/2026, 5:22:15 PM",
-    "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+    "time": "12/29/2026, 10:36:03 PM",
+    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
     "category": "Markets"
   },
   {
-    "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
-    "summary": "In 2026, quantum computers got more reliable and estimates for cracking modern cryptography fell sharply, pushing crypto to prepare.",
+    "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+    "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
     "source": "Decrypt",
-    "time": "12/28/2026, 4:01:03 PM",
-    "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+    "time": "12/29/2026, 9:34:57 PM",
+    "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
     "category": "Markets"
   },
   {
-    "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-    "summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
+    "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+    "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
     "source": "Decrypt",
-    "time": "12/28/2026, 1:01:03 PM",
-    "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+    "time": "12/29/2026, 9:08:10 PM",
+    "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+    "category": "Markets"
+  },
+  {
+    "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+    "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
+    "source": "Decrypt",
+    "time": "12/29/2026, 8:16:03 PM",
+    "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+    "category": "Markets"
+  },
+  {
+    "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+    "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
+    "source": "Decrypt",
+    "time": "12/29/2026, 7:31:02 PM",
+    "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+    "category": "Markets"
+  },
+  {
+    "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+    "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
+    "source": "Decrypt",
+    "time": "12/29/2026, 6:30:20 PM",
+    "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+    "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+    "source": "Decrypt",
+    "time": "12/29/2026, 5:34:37 PM",
+    "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+    "category": "Markets"
+  },
+  {
+    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+    "summary": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
+    "source": "Decrypt",
+    "time": "12/29/2026, 1:01:46 PM",
+    "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+    "category": "Markets"
+  },
+  {
+    "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+    "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
+    "source": "The Block",
+    "time": "12/29/2026, 7:54:26 PM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+    "category": "Markets"
+  },
+  {
+    "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+    "source": "The Block",
+    "time": "12/29/2026, 5:17:58 PM",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
     "category": "Markets"
   },
   {
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/28/2026, 10:51:23 AM",
     "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-    "category": "Markets"
-  },
-  {
-    "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-    "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
-    "source": "The Block",
-    "time": "12/28/2026, 10:45:58 AM",
-    "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-    "category": "Markets"
-  },
-  {
-    "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-    "summary": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.",
-    "source": "The Block",
-    "time": "12/28/2026, 8:01:42 AM",
-    "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
     "category": "Markets"
   }
 ]
