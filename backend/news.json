@@ -1,5 +1,29 @@
 [
   {
+    "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+    "summary": "A contributor has asked the XRP Ledger Foundation's board to review a core validator over his ties to xrp.cafe and First Ledger.",
+    "source": "CoinDesk",
+    "time": "12/30/2026, 10:18:02 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
+    "category": "Markets"
+  },
+  {
+    "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+    "summary": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges.",
+    "source": "CoinDesk",
+    "time": "12/30/2026, 7:01:00 AM",
+    "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+    "category": "Markets"
+  },
+  {
+    "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+    "summary": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over.",
+    "source": "CoinDesk",
+    "time": "12/30/2026, 6:47:16 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+    "category": "Markets"
+  },
+  {
     "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
     "summary": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund.",
     "source": "CoinDesk",
@@ -40,27 +64,43 @@
     "category": "Markets"
   },
   {
-    "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-    "summary": "The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound.",
-    "source": "CoinDesk",
-    "time": "12/29/2026, 12:15:28 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+    "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+    "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+    "source": "CoinTelegraph",
+    "time": "12/30/2026, 11:25:56 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-    "summary": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor.",
-    "source": "CoinDesk",
-    "time": "12/29/2026, 8:05:23 AM",
-    "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+    "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+    "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+    "source": "CoinTelegraph",
+    "time": "12/30/2026, 11:01:06 AM",
+    "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-    "summary": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001.",
-    "source": "CoinDesk",
-    "time": "12/29/2026, 7:55:28 AM",
-    "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+    "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+    "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
+    "source": "CoinTelegraph",
+    "time": "12/30/2026, 9:09:35 AM",
+    "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+    "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+    "source": "CoinTelegraph",
+    "time": "12/30/2026, 8:44:17 AM",
+    "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "12/30/2026, 7:00:00 AM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -85,46 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/30/2026, 12:02:40 AM",
     "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-    "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 11:12:43 PM",
-    "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-    "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 11:09:54 PM",
-    "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-    "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 10:59:45 PM",
-    "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-    "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 10:25:13 PM",
-    "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum to pause attester slashing amid AI security concerns",
-    "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
-    "source": "CoinTelegraph",
-    "time": "12/29/2026, 9:35:54 PM",
-    "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,14 @@
     "category": "Markets"
   },
   {
+    "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+    "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
+    "source": "The Block",
+    "time": "12/30/2026, 10:01:02 AM",
+    "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+    "category": "Markets"
+  },
+  {
     "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
     "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
     "source": "The Block",
@@ -245,14 +253,6 @@
     "source": "The Block",
     "time": "12/28/2026, 7:45:16 PM",
     "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-    "category": "Markets"
-  },
-  {
-    "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-    "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
-    "source": "The Block",
-    "time": "12/28/2026, 4:58:28 PM",
-    "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
     "category": "Markets"
   }
 ]
