@@ -1,5 +1,21 @@
 [
   {
+    "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+    "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years.",
+    "source": "CoinDesk",
+    "time": "12/31/2026, 8:29:15 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+    "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
+    "source": "CoinDesk",
+    "time": "12/31/2026, 5:39:51 AM",
+    "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+    "category": "Markets"
+  },
+  {
     "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
     "summary": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
     "source": "CoinDesk",
@@ -48,27 +64,51 @@
     "category": "Markets"
   },
   {
-    "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-    "summary": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details.",
-    "source": "CoinDesk",
-    "time": "12/30/2026, 12:55:26 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+    "source": "CoinTelegraph",
+    "time": "12/31/2026, 11:25:50 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-    "summary": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market.",
-    "source": "CoinDesk",
-    "time": "12/30/2026, 11:15:47 AM",
-    "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+    "source": "CoinTelegraph",
+    "time": "12/31/2026, 9:38:29 AM",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
-    "time": "12/30/2026, 11:19:54 PM",
+    "time": "12/31/2026, 7:00:00 AM",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+    "source": "CoinTelegraph",
+    "time": "12/31/2026, 6:09:07 AM",
+    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+    "source": "CoinTelegraph",
+    "time": "12/31/2026, 3:14:05 AM",
+    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "NSA names cryptographic algorithms at risk from AI advances",
+    "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
+    "source": "CoinTelegraph",
+    "time": "12/31/2026, 12:26:58 AM",
+    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -85,46 +125,6 @@
     "source": "CoinTelegraph",
     "time": "12/30/2026, 10:46:13 PM",
     "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-    "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
-    "source": "CoinTelegraph",
-    "time": "12/30/2026, 9:04:25 PM",
-    "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-    "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
-    "source": "CoinTelegraph",
-    "time": "12/30/2026, 8:38:27 PM",
-    "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-    "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
-    "source": "CoinTelegraph",
-    "time": "12/30/2026, 8:09:45 PM",
-    "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bittensor co-founder pledges to repay users after $39M hack",
-    "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
-    "source": "CoinTelegraph",
-    "time": "12/30/2026, 7:25:50 PM",
-    "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-    "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-    "source": "CoinTelegraph",
-    "time": "12/30/2026, 5:21:32 PM",
-    "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,22 @@
     "category": "Markets"
   },
   {
+    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+    "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
+    "source": "The Block",
+    "time": "12/31/2026, 10:13:35 AM",
+    "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "category": "Markets"
+  },
+  {
+    "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+    "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
+    "source": "The Block",
+    "time": "12/31/2026, 8:42:59 AM",
+    "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+    "category": "Markets"
+  },
+  {
     "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
     "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
     "source": "The Block",
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/30/2026, 4:40:48 PM",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-    "category": "Markets"
-  },
-  {
-    "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
-    "summary": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
-    "source": "The Block",
-    "time": "12/30/2026, 3:46:11 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-    "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
-    "source": "The Block",
-    "time": "12/30/2026, 10:01:02 AM",
-    "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
     "category": "Markets"
   }
 ]
