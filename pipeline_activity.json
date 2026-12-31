@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 00:06:34",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: Bitcoin slips below $47K as US stocks rise ahead o"
-  },
-  {
     "timestamp": "2026-12-15 00:07:19",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin slips below $47K as US stocks rise ahead o"
@@ -498,5 +493,10 @@
     "timestamp": "2027-01-01 00:00:22",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Bitcoin active addresses fall 11% in a week to low"
+  },
+  {
+    "timestamp": "2027-01-01 00:00:24",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
