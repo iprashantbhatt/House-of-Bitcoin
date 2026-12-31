@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 00:00:14",
-    "step": "SITE-UPDATE",
-    "details": "Updated HOB portal: Bitcoin dormant for 15 years moves at record pace:"
-  },
-  {
     "timestamp": "2026-12-16 00:01:04",
     "step": "IG-CAROUSEL",
     "details": "Published Instagram Carousel (3 slides)"
@@ -498,5 +493,10 @@
     "timestamp": "2027-01-01 00:06:40",
     "step": "YT-UPLOAD",
     "details": "Published YouTube Short: Bitcoin active addresses fall 11% in a week to low"
+  },
+  {
+    "timestamp": "2027-01-01 00:06:42",
+    "step": "IG-REEL",
+    "details": "Published Instagram Reel: Bitcoin active addresses fall 11% in a week to low"
   }
 ]
