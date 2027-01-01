@@ -1,5 +1,21 @@
 [
   {
+    "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+    "summary": "A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period.",
+    "source": "CoinDesk",
+    "time": "1/1/2027, 5:13:16 PM",
+    "link": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+    "category": "Markets"
+  },
+  {
+    "title": "10 outrageous forecasts for 2027",
+    "summary": "CoinDesk’s Omkar Goldbole offers ten outrageous scenarios meant to test the consensus for this year.",
+    "source": "CoinDesk",
+    "time": "1/1/2027, 4:46:53 PM",
+    "link": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+    "category": "Markets"
+  },
+  {
     "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
     "summary": "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.",
     "source": "CoinDesk",
@@ -48,19 +64,51 @@
     "category": "Markets"
   },
   {
-    "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-    "summary": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.",
-    "source": "CoinDesk",
-    "time": "12/30/2026, 8:32:04 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+    "title": "Where crypto’s biggest predictions went wrong in 2026",
+    "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+    "source": "CoinTelegraph",
+    "time": "1/1/2027, 6:13:39 PM",
+    "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
-    "title": "New York says new stablecoin regime meets GENIUS Act standards",
-    "summary": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.",
-    "source": "CoinDesk",
-    "time": "12/30/2026, 5:47:55 PM",
-    "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+    "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+    "source": "CoinTelegraph",
+    "time": "1/1/2027, 5:14:13 PM",
+    "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+    "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+    "source": "CoinTelegraph",
+    "time": "1/1/2027, 2:33:03 PM",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "CoinTelegraph",
+    "time": "1/1/2027, 2:31:03 PM",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+    "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+    "source": "CoinTelegraph",
+    "time": "1/1/2027, 1:20:41 PM",
+    "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+    "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+    "source": "CoinTelegraph",
+    "time": "1/1/2027, 12:43:13 PM",
+    "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -80,51 +128,27 @@
     "category": "Markets"
   },
   {
-    "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-    "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
-    "source": "CoinTelegraph",
-    "time": "12/31/2026, 5:59:29 PM",
-    "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+    "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+    "source": "Decrypt",
+    "time": "1/1/2027, 7:01:03 PM",
+    "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
     "category": "Markets"
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "CoinTelegraph",
-    "time": "12/31/2026, 3:10:18 PM",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+    "source": "Decrypt",
+    "time": "1/1/2027, 5:01:04 PM",
+    "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
     "category": "Markets"
   },
   {
-    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-    "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
-    "source": "CoinTelegraph",
-    "time": "12/31/2026, 1:40:29 PM",
-    "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-    "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
-    "source": "CoinTelegraph",
-    "time": "12/31/2026, 1:30:00 PM",
-    "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-    "source": "CoinTelegraph",
-    "time": "12/31/2026, 11:25:50 AM",
-    "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-    "source": "CoinTelegraph",
-    "time": "12/31/2026, 9:38:29 AM",
-    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+    "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+    "source": "Decrypt",
+    "time": "1/1/2027, 3:01:03 PM",
+    "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
     "category": "Markets"
   },
   {
@@ -168,27 +192,19 @@
     "category": "Markets"
   },
   {
-    "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-    "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-    "source": "Decrypt",
-    "time": "12/30/2026, 6:46:32 PM",
-    "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+    "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+    "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+    "source": "The Block",
+    "time": "1/1/2027, 7:01:02 PM",
+    "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
     "category": "Markets"
   },
   {
-    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-    "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
-    "source": "Decrypt",
-    "time": "12/30/2026, 6:01:02 PM",
-    "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-    "category": "Markets"
-  },
-  {
-    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-    "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
-    "source": "Decrypt",
-    "time": "12/30/2026, 5:36:58 PM",
-    "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+    "title": "Prediction market mania: Where do they go from here?",
+    "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
+    "source": "The Block",
+    "time": "1/1/2027, 4:01:02 PM",
+    "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
     "category": "Markets"
   },
   {
@@ -237,22 +253,6 @@
     "source": "The Block",
     "time": "12/31/2026, 3:54:45 PM",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
-    "category": "Markets"
-  },
-  {
-    "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-    "summary": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
-    "source": "The Block",
-    "time": "12/31/2026, 3:37:52 PM",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-    "category": "Markets"
-  },
-  {
-    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-    "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
-    "source": "The Block",
-    "time": "12/31/2026, 10:13:35 AM",
-    "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
     "category": "Markets"
   }
 ]
