@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 00:07:16",
-    "step": "YT-UPLOAD",
-    "details": "Published YouTube Short: Bitcoin dormant for 15 years moves at record pace:"
-  },
-  {
     "timestamp": "2026-12-16 00:08:09",
     "step": "IG-REEL",
     "details": "Published Instagram Reel: Bitcoin dormant for 15 years moves at record pace:"
@@ -498,5 +493,10 @@
     "timestamp": "2027-01-02 00:00:24",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Where crypto’s biggest predictions went wrong in 2"
+  },
+  {
+    "timestamp": "2027-01-02 00:00:26",
+    "step": "IG-CAROUSEL",
+    "details": "Published Instagram Carousel (3 slides)"
   }
 ]
