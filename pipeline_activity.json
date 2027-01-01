@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 12:00:51",
-    "step": "IG-CAROUSEL",
-    "details": "Published Instagram Carousel (3 slides)"
-  },
-  {
     "timestamp": "2026-12-17 00:00:13",
     "step": "SITE-UPDATE",
     "details": "Updated HOB portal: Bitcoin sinks below $43K as investors pull $780M f"
@@ -498,5 +493,10 @@
     "timestamp": "2027-01-02 00:06:15",
     "step": "VIDEO-RENDER",
     "details": "Rendered short: hob_final_2027-01-02_00-00-27.mp4"
+  },
+  {
+    "timestamp": "2027-01-02 00:06:20",
+    "step": "YT-UPLOAD",
+    "details": "Published YouTube Short: Where crypto’s biggest predictions went wrong in 2"
   }
 ]
