@@ -1,5 +1,13 @@
 [
   {
+    "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+    "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote President Trump on Friday evening.",
+    "source": "CoinDesk",
+    "time": "1/2/2027, 3:25:08 AM",
+    "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+    "category": "Markets"
+  },
+  {
     "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
     "summary": "A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period.",
     "source": "CoinDesk",
@@ -56,11 +64,19 @@
     "category": "Markets"
   },
   {
-    "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-    "summary": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
-    "source": "CoinDesk",
-    "time": "12/30/2026, 10:43:03 PM",
-    "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+    "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+    "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+    "source": "CoinTelegraph",
+    "time": "1/2/2027, 9:51:00 AM",
+    "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "Markets"
+  },
+  {
+    "title": "China proposes AI law requiring companies to keep systems under control",
+    "summary": "The proposed framework combines safety duties with support for AI development.",
+    "source": "CoinTelegraph",
+    "time": "1/2/2027, 8:31:00 AM",
+    "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -109,22 +125,6 @@
     "source": "CoinTelegraph",
     "time": "1/1/2027, 12:43:13 PM",
     "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-    "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
-    "source": "CoinTelegraph",
-    "time": "12/31/2026, 7:00:00 PM",
-    "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "Markets"
-  },
-  {
-    "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-    "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
-    "source": "CoinTelegraph",
-    "time": "12/31/2026, 6:32:01 PM",
-    "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "Markets"
   },
   {
@@ -192,6 +192,14 @@
     "category": "Markets"
   },
   {
+    "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+    "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+    "source": "The Block",
+    "time": "1/2/2027, 12:01:02 AM",
+    "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+    "category": "Markets"
+  },
+  {
     "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
     "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
     "source": "The Block",
@@ -245,14 +253,6 @@
     "source": "The Block",
     "time": "12/31/2026, 6:41:02 PM",
     "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
-    "category": "Markets"
-  },
-  {
-    "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
-    "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries. In 2026, Treasuries peaked in […]",
-    "source": "The Block",
-    "time": "12/31/2026, 6:00:00 PM",
-    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
     "category": "Markets"
   }
 ]
